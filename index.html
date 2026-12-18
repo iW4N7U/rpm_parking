@@ -874,6 +874,17 @@ function syncRegionPills() {
   });
 }
 
+/* 검색·주차장 선택 등으로 지도가 다른 곳으로 이동하면 알약 선택을 '전체'로 되돌린다 */
+function resetActiveRegion() {
+  if (activeRegionId === "all") return;
+  activeRegionId = "all";
+  syncRegionPills();
+  const bar = document.getElementById("regionPills");
+  if (bar && bar.scrollTo && bar.scrollLeft > 0) {
+    try { bar.scrollTo({ left: 0, behavior: "smooth" }); } catch (_) { bar.scrollLeft = 0; }
+  }
+}
+
 function selectRegion(id) {
   if (id === "all" || id === activeRegionId) activeRegionId = "all";
   else activeRegionId = id;
@@ -1123,6 +1134,7 @@ function openLotDetailModal(lot) {
 }
 
 function selectLot(lot, pan) {
+  resetActiveRegion();
   activeLotKey = lot.key;
   document.querySelectorAll(".lot-item").forEach(el => {
     el.classList.toggle("active", el.dataset.key === lot.key);
@@ -1376,6 +1388,7 @@ function finishSearch(list, kw, more) {
   }
   searchPlaces = list;
   searchActiveIdx = -1;
+  resetActiveRegion();
   setSearchStatus("🔎 '" + kw + "' 검색 결과 " + list.length + "곳" + (more ? " (상위 10곳)" : "") + " · 항목을 누르면 주변 주차장을 보여줍니다");
   const bounds = new kakao.maps.LatLngBounds();
 
