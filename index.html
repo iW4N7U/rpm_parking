@@ -236,24 +236,28 @@
   .panel-footer {
     flex-shrink: 0; padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
     border-top: 1px solid var(--line); background: #f9fafb;
-    display: flex; flex-direction: column; gap: 8px;
+    display: grid; grid-template-columns: 1fr 1fr; gap: 8px; align-items: stretch;
+  }
+  .usage-btn, .airport-btn {
+    min-width: 0; width: 100%; min-height: 44px; padding: 8px 10px; border-radius: 10px;
+    font-family: inherit; font-size: 13px; font-weight: 800; line-height: 1.2;
+    white-space: nowrap; cursor: pointer;
+    display: flex; align-items: center; gap: 4px;
   }
   .usage-btn {
-    width: 100%; min-height: 44px; padding: 10px 12px; border-radius: 10px;
     border: 1px solid #bfdbfe; background: #eff6ff; color: #1e40af;
-    font-family: inherit; font-size: 13.5px; font-weight: 800; cursor: pointer; text-align: left;
-    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    justify-content: space-between; text-align: left;
   }
   .usage-btn:active { background: #dbeafe; }
+  .usage-btn-label { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
   .usage-badge {
-    flex-shrink: 0; font-size: 11.5px; font-weight: 800; padding: 2px 8px; border-radius: 999px;
-    background: #ffffff; color: #1d4ed8; border: 1px solid #bfdbfe;
+    flex-shrink: 0; font-size: 10.5px; font-weight: 800; padding: 2px 6px; border-radius: 999px;
+    background: #ffffff; color: #1d4ed8; border: 1px solid #bfdbfe; line-height: 1.25;
   }
   .usage-badge.over { background: #fef2f2; color: #b91c1c; border-color: #fecaca; }
   .airport-btn {
-    width: 100%; min-height: 44px; padding: 11px 12px; border-radius: 10px;
     border: 1px solid #a7f3d0; background: #ecfdf5; color: #065f46;
-    font-family: inherit; font-size: 13.5px; font-weight: 800; cursor: pointer; text-align: left;
+    justify-content: center; text-align: center;
   }
   .airport-btn:active { background: #d1fae5; }
 
@@ -590,6 +594,9 @@
   @media (max-width: 359px) {
     .guide-mini-btn { padding: 0 6px; font-size: 11.5px; }
     .panel-bar-title { font-size: 13.5px; gap: 4px; }
+    .panel-footer { gap: 6px; padding-left: 10px; padding-right: 10px; }
+    .usage-btn, .airport-btn { padding: 8px 7px; font-size: 11.5px; gap: 3px; }
+    .usage-badge { font-size: 10px; padding: 1px 5px; }
   }
 </style>
 </head>
@@ -616,10 +623,10 @@
     </div>
     <div class="panel-footer">
       <button type="button" class="usage-btn" id="usageBtn" title="이달의 무료주차 이용내역 보기">
-        <span>🗓️ 이달의 무료주차 이용내역</span>
+        <span class="usage-btn-label">🗓️ 이달 사용내역</span>
         <span class="usage-badge" id="usageBadge">0/3</span>
       </button>
-      <button type="button" class="airport-btn" id="airportBtn">✈️ 공항 서비스 안내</button>
+      <button type="button" class="airport-btn" id="airportBtn" title="공항 서비스 안내 보기">✈️ 공항 서비스</button>
     </div>
   </aside>
 
