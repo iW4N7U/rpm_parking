@@ -53,28 +53,80 @@
 
   .panel-body { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; }
 
-  /* ===== 장소·주소 검색 ===== */
-  .search-section { padding: 10px 12px 8px; border-bottom: 1px solid var(--line); background: #fff; flex-shrink: 0; }
-  .search-box { display: flex; gap: 6px; }
-  .search-box input {
-    flex: 1; min-width: 0; min-height: 44px; padding: 10px 11px; border: 1px solid #d1d5db; border-radius: 9px;
-    font-family: inherit; font-size: 14px; color: var(--ink); background: #fff;
+  /* ===== 지도 상단 플로팅 스택: 검색바 + 지역 알약 바 ===== */
+  .map-top-stack {
+    position: absolute; top: 10px; left: 0; right: 0; z-index: 40;
+    display: flex; flex-direction: column; align-items: center; gap: 7px;
+    padding: 0 10px; pointer-events: none;
   }
-  .search-box input:focus { outline: none; border-color: #2563eb; box-shadow: 0 0 0 3px rgba(37,99,235,0.15); }
-  .search-btn {
-    min-height: 44px; padding: 10px 14px; border: none; border-radius: 9px; background: #1d4ed8; color: #ffffff;
-    font-family: inherit; font-size: 13.5px; font-weight: 800; cursor: pointer; white-space: nowrap; flex-shrink: 0;
+  .map-top-stack > * { pointer-events: auto; }
+  .map-search { position: relative; width: min(780px, 100%); }
+  .ms-bar {
+    display: flex; align-items: center; gap: 4px;
+    background: rgba(255,255,255,0.98); border: 1px solid rgba(15,23,42,0.10);
+    border-radius: 999px; padding: 4px 4px 4px 13px;
+    box-shadow: 0 4px 16px rgba(15,23,42,0.20);
   }
-  .search-btn:active { background: #1e40af; }
-  .search-clear {
-    min-height: 44px; padding: 10px 11px; border: 1px solid #e5e7eb; border-radius: 9px; background: #f9fafb; color: #6b7280;
-    font-family: inherit; font-size: 14px; font-weight: 800; cursor: pointer; flex-shrink: 0;
+  .ms-bar:focus-within { border-color: #2563eb; box-shadow: 0 4px 18px rgba(37,99,235,0.24); }
+  .ms-icon { flex-shrink: 0; font-size: 15px; line-height: 1; }
+  .ms-bar input {
+    flex: 1; min-width: 0; height: 40px; padding: 0 4px; border: none; outline: none; background: transparent;
+    font-family: inherit; font-size: 14.5px; font-weight: 600; color: var(--ink);
   }
-  .search-clear:active { background: #e5e7eb; }
-  .search-status { font-size: 12px; color: #4b5563; font-weight: 700; margin-top: 7px; line-height: 1.45; word-break: break-word; }
+  .ms-bar input::placeholder { color: #6b7280; font-weight: 500; }
+  .ms-x {
+    flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center;
+    width: 34px; height: 34px; padding: 0; border: none; border-radius: 50%; background: #f1f5f9; color: #475569;
+    font-family: inherit; font-size: 13px; font-weight: 800; line-height: 1; cursor: pointer;
+  }
+  .ms-x:active { background: #e2e8f0; }
+  .ms-btn {
+    flex-shrink: 0; height: 40px; padding: 0 16px; border: none; border-radius: 999px;
+    background: #1d4ed8; color: #ffffff; font-family: inherit; font-size: 13.5px; font-weight: 800;
+    white-space: nowrap; cursor: pointer;
+  }
+  .ms-btn:active { background: #1e40af; }
+  .ms-drop {
+    display: none; position: absolute; left: 0; right: 0; top: calc(100% + 7px); z-index: 2;
+    flex-direction: column; overflow: hidden;
+    background: rgba(255,255,255,0.99); border: 1px solid rgba(15,23,42,0.10);
+    border-radius: 14px; box-shadow: 0 10px 28px rgba(15,23,42,0.26);
+  }
+  .ms-drop.open { display: flex; }
+  .ms-drop-head {
+    display: flex; align-items: flex-start; justify-content: space-between; gap: 8px;
+    padding: 8px 8px 6px 12px; border-bottom: 1px solid #eef2f7; flex-shrink: 0;
+  }
+  .search-status { flex: 1; min-width: 0; font-size: 12px; color: #374151; font-weight: 700; margin-top: 4px; line-height: 1.45; word-break: break-word; }
   .search-status[hidden] { display: none; }
-  .search-results { margin-top: 6px; max-height: 156px; overflow-y: auto; display: flex; flex-direction: column; gap: 5px; }
+  .ms-drop-x {
+    flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center;
+    width: 28px; height: 28px; padding: 0; border: 1px solid #e5e7eb; border-radius: 8px;
+    background: #f9fafb; color: #6b7280; font-family: inherit; font-size: 12px; font-weight: 800; line-height: 1; cursor: pointer;
+  }
+  .search-results {
+    padding: 6px 8px 8px; max-height: 208px; overflow-y: auto;
+    display: flex; flex-direction: column; gap: 5px;
+  }
   .search-results:empty { display: none; }
+  .region-scroll {
+    width: min(780px, 100%); display: flex; gap: 6px;
+    overflow-x: auto; overflow-y: hidden; padding: 2px 2px 4px;
+    -webkit-overflow-scrolling: touch; scrollbar-width: none;
+  }
+  .region-scroll::-webkit-scrollbar { display: none; }
+  .region-pill {
+    flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center;
+    height: 34px; padding: 0 11px; border-radius: 999px;
+    border: 1px solid rgba(15,23,42,0.10); background: rgba(255,255,255,0.97);
+    color: #1f2937; font-family: inherit; font-size: 12.5px; font-weight: 800; line-height: 1;
+    white-space: nowrap; cursor: pointer; box-shadow: 0 2px 8px rgba(15,23,42,0.16);
+  }
+  .region-pill:active { background: #eef2ff; }
+  .region-pill.active { background: #1d4ed8; border-color: #1d4ed8; color: #ffffff; }
+  .region-pill.ktx { border-color: #ddd6fe; color: #5b21b6; }
+  .region-pill.ktx.active { background: #7c3aed; border-color: #7c3aed; color: #ffffff; }
+  .map-wrap.roadview-active .map-top-stack { display: none; }
   .sr-item {
     display: flex; align-items: flex-start; gap: 8px; width: 100%; text-align: left;
     border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; background: #fff; cursor: pointer; font-family: inherit;
@@ -431,8 +483,13 @@
     .lot-toggle { font-size: 13.5px; min-height: 40px; }
     .lot-toggle .notice-ymd { font-size: 12.5px; }
     .pk-info-card { width: 280px; }
-    .search-section { padding: 8px 10px 7px; }
-    .search-results { max-height: 120px; }
+    .map-top-stack { top: 8px; gap: 6px; padding: 0 8px; }
+    .map-search, .region-scroll { width: 100%; }
+    .ms-bar input { height: 38px; font-size: 14px; }
+    .ms-btn { height: 38px; padding: 0 14px; }
+    .ms-x { width: 32px; height: 32px; }
+    .region-pill { height: 33px; padding: 0 12px; }
+    .search-results { max-height: 128px; }
     .sheet-modal { padding: 10px; }
     .lot-modal-box { max-height: 90vh; }
     .sheet-head .lot-modal-name { font-size: 16.5px; }
@@ -466,15 +523,6 @@
       </div>
     </div>
     <div class="panel-body">
-      <div class="search-section" id="searchSection" role="search" aria-label="장소 또는 주소 검색">
-        <div class="search-box">
-          <input id="kw" type="text" placeholder="장소 또는 주소 검색" autocomplete="off" aria-label="장소 또는 주소 검색">
-          <button type="button" id="searchClearBtn" class="search-clear" title="검색 초기화" aria-label="검색 초기화">✕</button>
-          <button type="button" id="searchBtn" class="search-btn">검색</button>
-        </div>
-        <div class="search-status" id="searchStatus" hidden></div>
-        <div class="search-results" id="searchResults"></div>
-      </div>
       <div class="lot-list" id="lotList"></div>
     </div>
     <div class="panel-footer">
@@ -484,6 +532,25 @@
 
   <div class="map-wrap">
     <div id="map"></div>
+
+    <div class="map-top-stack" id="mapTopStack">
+      <div class="map-search" role="search" aria-label="장소 또는 주소 검색">
+        <div class="ms-bar">
+          <span class="ms-icon" aria-hidden="true">🔍</span>
+          <input id="kw" type="text" placeholder="장소 또는 주소 검색" autocomplete="off" aria-label="장소 또는 주소 검색">
+          <button type="button" id="searchClearBtn" class="ms-x" title="검색 초기화" aria-label="검색 초기화">✕</button>
+          <button type="button" id="searchBtn" class="ms-btn">검색</button>
+        </div>
+        <div class="ms-drop" id="searchDrop" role="region" aria-label="검색 결과">
+          <div class="ms-drop-head">
+            <div class="search-status" id="searchStatus" hidden></div>
+            <button type="button" id="searchDropClose" class="ms-drop-x" title="검색 결과 닫기" aria-label="검색 결과 닫기">✕</button>
+          </div>
+          <div class="search-results" id="searchResults"></div>
+        </div>
+      </div>
+      <div class="region-scroll" id="regionPills" role="group" aria-label="지역별 무료주차장"></div>
+    </div>
 
     <div class="map-fab-group">
       <button type="button" class="map-fab" id="gpsFab" aria-pressed="false">📡 내 위치</button>
@@ -586,6 +653,7 @@ let groupExpanded = {};
 let lotGroupIdByKey = {};
 let lotGroupEls = {};
 let lotItemEls = {};
+let activeRegionId = "all";
 
 /* 초기 현재 위치 */
 let autoLocating = false;
@@ -762,23 +830,86 @@ function buildLotGroups() {
     if (!regionMap.has(r)) regionMap.set(r, []);
     regionMap.get(r).push(lot);
   });
-  const groups = [];
-  if (regionMap.has("서울")) {
-    groups.push({ id: "region:서울", name: "서울", kind: "region", lots: regionMap.get("서울") });
-  }
-  Array.from(regionMap.keys())
-    .filter(r => r !== "서울" && r !== "기타")
-    .sort((a, b) => a.localeCompare(b, "ko"))
-    .forEach(r => {
-      groups.push({ id: "region:" + r, name: r, kind: "region", lots: regionMap.get(r) });
+  /* 일반 지역은 무료주차장 개수 내림차순, 같으면 가나다순. KTX 주차장은 항상 맨 마지막. */
+  const groups = Array.from(regionMap.keys())
+    .map(r => ({ id: "region:" + r, name: r, kind: "region", lots: regionMap.get(r) }))
+    .sort((a, b) => {
+      if (b.lots.length !== a.lots.length) return b.lots.length - a.lots.length;
+      return a.name.localeCompare(b.name, "ko");
     });
-  if (regionMap.has("기타")) {
-    groups.push({ id: "region:기타", name: "기타", kind: "region", lots: regionMap.get("기타") });
-  }
   if (ktxLots.length) {
     groups.push({ id: "ktx", name: "KTX 주차장", kind: "ktx", lots: ktxLots });
   }
   return groups;
+}
+
+/* ===== 지도 상단 지역 알약(pill) 바 ===== */
+function renderRegionPills() {
+  const bar = document.getElementById("regionPills");
+  if (!bar) return;
+  if (activeRegionId !== "all" && !currentLotGroups.some(g => g.id === activeRegionId)) activeRegionId = "all";
+  bar.innerHTML = "";
+  const addPill = (id, label, extraClass) => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "region-pill" + (extraClass ? " " + extraClass : "") + (activeRegionId === id ? " active" : "");
+    b.dataset.region = id;
+    b.setAttribute("aria-pressed", activeRegionId === id ? "true" : "false");
+    b.textContent = label;
+    b.addEventListener("click", () => selectRegion(id));
+    bar.appendChild(b);
+  };
+  addPill("all", "전체 (" + lots.length + ")", "all");
+  currentLotGroups.forEach(g => {
+    const shortName = g.kind === "ktx" ? "KTX" : g.name;
+    addPill(g.id, shortName + " (" + g.lots.length + ")", g.kind === "ktx" ? "ktx" : "");
+  });
+}
+
+function syncRegionPills() {
+  document.querySelectorAll("#regionPills .region-pill").forEach(b => {
+    const on = b.dataset.region === activeRegionId;
+    b.classList.toggle("active", on);
+    b.setAttribute("aria-pressed", on ? "true" : "false");
+  });
+}
+
+function selectRegion(id) {
+  if (id === "all" || id === activeRegionId) activeRegionId = "all";
+  else activeRegionId = id;
+  syncRegionPills();
+
+  const bar = document.getElementById("regionPills");
+  const activePill = bar ? bar.querySelector(".region-pill.active") : null;
+  if (bar && activePill && bar.scrollTo) {
+    const left = activePill.offsetLeft - Math.max(0, (bar.clientWidth - activePill.offsetWidth) / 2);
+    try { bar.scrollTo({ left: Math.max(0, left), behavior: "smooth" }); } catch (_) { bar.scrollLeft = left; }
+  }
+
+  if (activeRegionId === "all") { fitAllLots(); return; }
+  const g = currentLotGroups.find(x => x.id === activeRegionId);
+  if (!g) { fitAllLots(); return; }
+
+  if (map && g.lots.length) {
+    try {
+      if (g.lots.length === 1) {
+        map.setLevel(5);
+        map.panTo(new kakao.maps.LatLng(g.lots[0].lat, g.lots[0].lng));
+      } else {
+        const b = new kakao.maps.LatLngBounds();
+        g.lots.forEach(l => b.extend(new kakao.maps.LatLng(l.lat, l.lng)));
+        applyBounds(b);
+      }
+    } catch (_) {}
+  }
+
+  /* 하단 목록: 해당 지역 그룹을 펼치고 그 그룹 위치로 부드럽게 스크롤 */
+  groupExpanded[g.id] = true;
+  setGroupExpandedDom(g, true);
+  const el = lotGroupEls[g.id];
+  if (el && el.scrollIntoView) {
+    try { el.scrollIntoView({ behavior: "smooth", block: "start" }); } catch (_) { el.scrollIntoView(); }
+  }
 }
 
 function isGroupExpanded(g) {
@@ -876,6 +1007,8 @@ function renderLotList() {
   document.getElementById("restoreCount").textContent = String(lots.length);
 
   if (!lots.length) {
+    currentLotGroups = [];
+    renderRegionPills();
     const d = document.createElement("div");
     d.className = "empty";
     d.textContent = "표시할 무료주차장이 없습니다.";
@@ -884,6 +1017,7 @@ function renderLotList() {
   }
 
   currentLotGroups = buildLotGroups();
+  renderRegionPills();
 
   currentLotGroups.forEach(g => {
     const groupEl = document.createElement("div");
@@ -1056,12 +1190,25 @@ function renderLotMarkers() {
   });
 }
 
+/* 상단 플로팅 스택에 마커가 가리지 않도록 위쪽 여백을 두고 범위를 맞춘다 */
+function applyBounds(b) {
+  if (!map) return;
+  const stack = document.getElementById("mapTopStack");
+  const visible = stack && stack.offsetParent !== null;
+  const topPad = visible ? Math.round(stack.getBoundingClientRect().height) + 22 : 20;
+  try {
+    map.setBounds(b, topPad, 22, 22, 22);
+  } catch (_) {
+    try { map.setBounds(b); } catch (_) {}
+  }
+}
+
 function fitAllLots() {
   if (!map || !lots.length) return;
   try {
     const b = new kakao.maps.LatLngBounds();
     lots.forEach(lot => b.extend(new kakao.maps.LatLng(lot.lat, lot.lng)));
-    map.setBounds(b);
+    applyBounds(b);
   } catch (_) {}
 }
 
@@ -1072,6 +1219,16 @@ function setSearchStatus(text) {
   if (!text) { el.textContent = ""; el.hidden = true; return; }
   el.textContent = text;
   el.hidden = false;
+}
+
+function showSearchDrop() {
+  const d = document.getElementById("searchDrop");
+  if (d) d.classList.add("open");
+}
+
+function hideSearchDrop() {
+  const d = document.getElementById("searchDrop");
+  if (d) d.classList.remove("open");
 }
 
 function closeSearchInfo() {
@@ -1092,6 +1249,7 @@ function clearSearchPins() {
 function clearSearch(focus) {
   searchSeq++;
   clearSearchPins();
+  hideSearchDrop();
   const resultsEl = document.getElementById("searchResults");
   if (resultsEl) resultsEl.innerHTML = "";
   setSearchStatus("");
@@ -1174,6 +1332,7 @@ function doSearch() {
   clearSearchPins();
   document.getElementById("searchResults").innerHTML = "";
   setSearchStatus("🔎 '" + kw + "' 검색 중…");
+  showSearchDrop();
 
   const fallbackAddress = () => {
     if (seq !== searchSeq) return;
@@ -1205,6 +1364,7 @@ function doSearch() {
 function finishSearch(list, kw, more) {
   const resultsEl = document.getElementById("searchResults");
   resultsEl.innerHTML = "";
+  showSearchDrop();
   if (!list.length) {
     searchPlaces = [];
     setSearchStatus("검색 결과가 없습니다. 장소명이나 주소를 바꿔 보세요.");
@@ -1295,6 +1455,7 @@ function selectSearchResult(idx) {
     if (o._wrap) o._wrap.classList.toggle("active", i === idx);
   });
   clearActiveLot();
+  hideSearchDrop();
   map.setLevel(5);
   map.panTo(new kakao.maps.LatLng(p.lat, p.lng));
   openSearchInfo(idx, true);
@@ -1381,6 +1542,11 @@ document.getElementById("kw").addEventListener("keydown", (e) => {
   if (e.key === "Enter") { e.preventDefault(); doSearch(); }
 });
 document.getElementById("searchClearBtn").addEventListener("click", () => clearSearch(true));
+document.getElementById("searchDropClose").addEventListener("click", hideSearchDrop);
+document.getElementById("kw").addEventListener("focus", () => {
+  const st = document.getElementById("searchStatus");
+  if (searchPlaces.length || (st && !st.hidden && st.textContent)) showSearchDrop();
+});
 
 function showMyLocationDot(loc) {
   if (!map) return;
@@ -1476,7 +1642,10 @@ function toggleRoadviewMode() {
     rvFab.classList.toggle("active", roadviewMode);
     rvFab.setAttribute("aria-pressed", roadviewMode ? "true" : "false");
   }
+  const mapWrapEl = document.querySelector(".map-wrap");
+  if (mapWrapEl) mapWrapEl.classList.toggle("roadview-active", roadviewMode);
   if (roadviewMode) {
+    hideSearchDrop();
     map.addOverlayMapTypeId(kakao.maps.MapTypeId.ROADVIEW);
     closeLotInfo();
     mapToast("지도를 클릭하면 그 위치의 로드뷰가 열립니다.");
@@ -1513,6 +1682,7 @@ document.addEventListener("keydown", (e) => {
   if (e.key === "Escape") {
     document.querySelectorAll(".sheet-modal.open").forEach(m => m.classList.remove("open"));
     document.getElementById("rvModal").classList.remove("open");
+    hideSearchDrop();
   }
 });
 
@@ -1906,7 +2076,8 @@ async function init() {
   kakao.maps.event.addListener(map, "click", function(mouseEvent) {
     const latlng = mouseEvent.latLng;
     if (distMode) { addDistancePoint(latlng); return; }
-    if (roadviewMode) { openRoadview(latlng.getLat(), latlng.getLng(), "선택한 위치 로드뷰"); }
+    if (roadviewMode) { openRoadview(latlng.getLat(), latlng.getLng(), "선택한 위치 로드뷰"); return; }
+    hideSearchDrop();
   });
   kakao.maps.event.addListener(map, "mousemove", function(mouseEvent) {
     if (!distMode || !distPoints.length) return;
