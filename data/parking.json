@@ -1,0 +1,2159 @@
+{
+ "schema": 1,
+ "generated_at": "2026-12-19T00:28:00+09:00",
+ "source": {
+  "page_url": "https://www.shinhancard.com/pconts/html/card/apply/credit/1188292_2207.html",
+  "fragment_url": "https://www.shinhancard.com/pconts/html/card/etc/parking_lot.html",
+  "card": "신한카드 RPM Platinum#"
+ },
+ "hashes": {
+  "page_hash": "a0b673818bbb1c906bdb50ffe648a1e6cbe01296239681d5383337ead764af52",
+  "modal_hash": "f736a8662948edb78d394bff8867b06767dc0bdd6025f310053f492fc438097b"
+ },
+ "counts": {
+  "total": 32,
+  "major": 25,
+  "ktx": 7,
+  "ktx_stations": 5
+ },
+ "service_guide": {
+  "title": "서비스 이용안내(필독)",
+  "subtitle": "신한카드 RPM Platinum# 무료주차 이용기준",
+  "intro": {
+   "kind": "list",
+   "style": "dot",
+   "items": [
+    {
+     "text": "주차 후 출차 시 신한카드 RPM Platinum#을 제시 또는 무인정산기를 이용하여 이용기준에 따른 정상 승인 확인 후 제공"
+    }
+   ]
+  },
+  "criteria": {
+   "kind": "list",
+   "style": "asterisk",
+   "items": [
+    {
+     "text": "전월 1일~말일 사이에 신한카드 Platinum# 1회 이상 이용 시 일 1회, 월 3회까지 제공(본인/가족카드 통합, Platinum# 계열 통합)"
+    },
+    {
+     "text": "아멕스 브랜드는 전월 실적 30만원 이상 시 서비스가 제공됩니다."
+    },
+    {
+     "text": "신규 발급 회원의 경우 카드사용 등록월을 포함하여 1개월 간은 전월 실적 체크 없이 제공됩니다."
+    },
+    {
+     "text": "1일 무료주차는 당일 입차 후 주차장별 당일 업무 종료시간, 24시간 운영 주차장의 경우에는 당일 밤 12시 전까지 출차하는 경우에 제공되며, 해당 시간 초과 주차 시 주차장 기준에 따르는 요금을 현장에서 납부하셔야 합니다."
+    },
+    {
+     "text": "KTX역사 주차장 중 24시간 운영되는 주차장의 경우, 24시간 기준으로 1일 무료 주차가 제공됩니다.(예, 5월 7일 오후 2시에 입차, 8일 오후 2시 이전까지 출차 시 무료 주차 적용)"
+    },
+    {
+     "text": "1일 무료 주차 서비스 요청 없이 카드 제시 시 주차장 이용요금이 결제 될 수 있으니 주의바랍니다."
+    },
+    {
+     "text": "주차장이 만차일 경우 부득이 무료주차 서비스 제공이 불가하오니 양해 부탁드립니다."
+    }
+   ]
+  },
+  "notes": [
+   {
+    "kind": "list",
+    "style": "dot",
+    "items": [
+     {
+      "text": "주차장명/주소/운영시간 및 지도보기(*: 주차장은 유인주차장으로 서비스 제공)"
+     }
+    ]
+   },
+   {
+    "kind": "list",
+    "style": "asterisk",
+    "items": [
+     {
+      "text": "(타워)는 타워식 주차장을 의미하며 주차장내 타워주차를 위한 엘리베이터 또는 리프트에 진입이 가능한 차량만 주차가 가능합니다.",
+      "children": [
+       {
+        "kind": "list",
+        "style": "dash",
+        "items": [
+         {
+          "text": "명동눈스퀘어(타워)는 전장 4895mm, 전폭 1865mm, 전고 1490mm 이하의 차량만 주차가 가능하며, 기준에 충족하지 못하거나 차량 파손 위험이 있는 경우 주차가 제한됩니다."
+         },
+         {
+          "text": "명동눈스퀘어 주차장은 노면에 주차 공간이 있을 경우에는 타워 출입 불가 차량도 이용 가능합니다."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": "오피시아 주차장은 지하5층 주차 요원 지시에 따라 리프트/노면 주차 이용이 가능합니다."
+     }
+    ]
+   },
+   {
+    "kind": "list",
+    "style": "asterisk",
+    "items": [
+     {
+      "text": "상기 KTX역사 주차장에 한하여 서비스 받으실 수 있습니다."
+     },
+     {
+      "text": "상기 외 주변 공영 주차장은 서비스 제공이 불가하오니, 사전에 확인 후 이용하시기 바랍니다."
+     }
+    ]
+   }
+  ],
+  "notice_date": "26.12.19",
+  "signature": "b7a9daa6ece2efe47d4fdabb070db437fb595b4a60e8062fa45161fe7895ab79"
+ },
+ "airport": {
+  "title": "공항 서비스 안내",
+  "blocks": [
+   {
+    "kind": "heading",
+    "level": 5,
+    "text": "공항 발렛파킹 서비스"
+   },
+   {
+    "kind": "list",
+    "style": "dot",
+    "items": [
+     {
+      "text": "인천공항 발렛파킹 무료(월 3회)"
+     }
+    ]
+   },
+   {
+    "kind": "list",
+    "style": "asterisk",
+    "items": [
+     {
+      "text": "RPM Platinum# 직전월 이용금액(일시불+할부) 30만원 이상 시 제공, 월 3회 제공(본인/가족 합산)"
+     },
+     {
+      "text": "신규 발급 회원의 경우 카드사용 등록월의 익월말(등록월+1개월)까지 전월이용금액 체크없이 제공"
+     },
+     {
+      "text": "주차비는 전액 회원님 부담이며 발렛파킹에 한하여 무료서비스가 제공"
+     },
+     {
+      "text": "서비스 이용 시 사전 예약해야 하며, 현장 상황에 따라 당일 이용도 가능할 수 있습니다.",
+      "children": [
+       {
+        "kind": "list",
+        "style": "dash",
+        "items": [
+         {
+          "text": "예약 바로가기 제1여객터미널 : https://maxerve-mparking.com/Valet/",
+          "links": [
+           {
+            "label": "https://maxerve-mparking.com/Valet/",
+            "href": "https://maxerve-mparking.com/Valet/"
+           }
+          ]
+         },
+         {
+          "text": "예약 바로가기 제2여객터미널 : https://valet.amanopark.co.kr/#/reservation_form",
+          "links": [
+           {
+            "label": "https://valet.amanopark.co.kr/#/reservation_form",
+            "href": "https://valet.amanopark.co.kr/#/reservation_form"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "heading",
+    "level": 4,
+    "text": "인천공항 내 무료 커피, 레스토랑 할인"
+   },
+   {
+    "kind": "list",
+    "style": "dot",
+    "items": [
+     {
+      "text": "여객터미널 및 탑승동 면세지역 내 10여개 매장에서 탑승권과 플래티늄# 카드 제시 시 커피(아메리카노) 무료 제공",
+      "children": [
+       {
+        "kind": "list",
+        "style": "dash",
+        "items": [
+         {
+          "text": "대상매장",
+          "children": [
+           {
+            "kind": "table",
+            "rows": [
+             [
+              {
+               "text": "구분",
+               "th": true,
+               "colspan": 2
+              },
+              {
+               "text": "제공업장",
+               "th": true
+              },
+              {
+               "text": "상세위치",
+               "th": true
+              }
+             ],
+             [
+              {
+               "text": "여객터미널1 (T1)",
+               "th": false,
+               "rowspan": 7
+              },
+              {
+               "text": "탑승동",
+               "th": false
+              },
+              {
+               "text": "커피빈",
+               "th": false
+              },
+              {
+               "text": "탑승동 3층 105번 게이트 부근",
+               "th": false
+              }
+             ],
+             [
+              {
+               "text": "일반지역",
+               "th": false,
+               "rowspan": 2
+              },
+              {
+               "text": "커피앳웍스",
+               "th": false
+              },
+              {
+               "text": "일반지역 3층 12번 게이트 부근",
+               "th": false
+              }
+             ],
+             [
+              {
+               "text": "잠바주스",
+               "th": false
+              },
+              {
+               "text": "일반지역 3층 10번 게이트 부근",
+               "th": false
+              }
+             ],
+             [
+              {
+               "text": "여객터미널",
+               "th": false,
+               "rowspan": 4
+              },
+              {
+               "text": "던킨 키오스크점",
+               "th": false
+              },
+              {
+               "text": "여객터미널 3층 출입구 부근",
+               "th": false
+              }
+             ],
+             [
+              {
+               "text": "엔젤리너스(서편)",
+               "th": false
+              },
+              {
+               "text": "여객터미널 3층 49번 게이트 부근",
+               "th": false
+              }
+             ],
+             [
+              {
+               "text": "리브팜",
+               "th": false
+              },
+              {
+               "text": "여객터미널 3층 면세지역 41번 게이트 부근",
+               "th": false
+              }
+             ],
+             [
+              {
+               "text": "베스킨라벤스31",
+               "th": false
+              },
+              {
+               "text": "여객터미널 3층면세지역 24번 게이트 부근",
+               "th": false
+              }
+             ],
+             [
+              {
+               "text": "여객터미널2 (T2)",
+               "th": false,
+               "rowspan": 7
+              },
+              {
+               "text": "여객터미널",
+               "th": false,
+               "rowspan": 2
+              },
+              {
+               "text": "커피앳웍스",
+               "th": false
+              },
+              {
+               "text": "여객터미널 3층 면세지역 264번 게이트 부근",
+               "th": false
+              }
+             ],
+             [
+              {
+               "text": "던킨도너츠",
+               "th": false
+              },
+              {
+               "text": "여객터미널 3층 면세지역 253번 탑승구 부근",
+               "th": false
+              }
+             ],
+             [
+              {
+               "text": "일반지역",
+               "th": false
+              },
+              {
+               "text": "커피앳웍스",
+               "th": false
+              },
+              {
+               "text": "일반지역 1층 10번 게이트 부근",
+               "th": false
+              }
+             ],
+             [
+              {
+               "text": "면세지역",
+               "th": false
+              },
+              {
+               "text": "크리스피크림 도넛",
+               "th": false
+              },
+              {
+               "text": "3층 면세지역 232번 게이트 부근",
+               "th": false
+              }
+             ]
+            ],
+            "caption": "인천공항 내 커피 무료 제공 업장 안내"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "kind": "list",
+        "style": "asterisk",
+        "items": [
+         {
+          "text": "전월 1일~말일 사이에 신한카드 Platinum# 1회 이상 이용 시 월 1회(2잔), 연 6회(12잔)까지 제공(본인/가족카드 통합, 신한카드 Platinum# 계열 통합)"
+         },
+         {
+          "text": "카드 사용등록월을 포함하여 2개월 간은 전월 실적 체크 없이 제공됩니다."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": "공항 내 주요 레스토랑 10% 현장할인",
+      "children": [
+       {
+        "kind": "list",
+        "style": "dash",
+        "items": [
+         {
+          "text": "대상매장",
+          "children": [
+           {
+            "kind": "table",
+            "rows": [
+             [
+              {
+               "text": "업체명",
+               "th": true
+              },
+              {
+               "text": "제공업장",
+               "th": true
+              },
+              {
+               "text": "위치",
+               "th": true
+              }
+             ],
+             [
+              {
+               "text": "롯데GRS (T1)",
+               "th": false,
+               "rowspan": 3
+              },
+              {
+               "text": "효자곰탕",
+               "th": false
+              },
+              {
+               "text": "여객터미널 1층 일반지역 중앙 플레이팅",
+               "th": false,
+               "rowspan": 3
+              }
+             ],
+             [
+              {
+               "text": "소담반상",
+               "th": false
+              }
+             ],
+             [
+              {
+               "text": "공평왕돈까스",
+               "th": false
+              }
+             ],
+             [
+              {
+               "text": "롯데GRS (T2)",
+               "th": false,
+               "rowspan": 6
+              },
+              {
+               "text": "효자곰탕",
+               "th": false
+              },
+              {
+               "text": "면세지역 4층 249번 탑승구 부근 플레이팅",
+               "th": false,
+               "rowspan": 6
+              }
+             ],
+             [
+              {
+               "text": "소담반상",
+               "th": false
+              }
+             ],
+             [
+              {
+               "text": "호호카츠",
+               "th": false
+              }
+             ],
+             [
+              {
+               "text": "정육면체",
+               "th": false
+              }
+             ],
+             [
+              {
+               "text": "콘타이",
+               "th": false
+              }
+             ],
+             [
+              {
+               "text": "텍싱5",
+               "th": false
+              }
+             ]
+            ],
+            "caption": "인천공항 내 레스토랑 할인 업장 안내"
+           },
+           {
+            "kind": "para",
+            "text": "인천공항 제 1터미널 제휴 업장 리뉴얼 대체 업장 안내"
+           },
+           {
+            "kind": "list",
+            "style": "dash",
+            "items": [
+             {
+              "text": "기간 : 10/12(월)~11/30(월)"
+             },
+             {
+              "text": "대상 업장 : 인천 1터미널 플레이팅 일반지역 소담반상/효자곰탕/공평왕돈까스 3개 매장"
+             },
+             {
+              "text": "대체 업장 : 인천 1터미널 플레이팅 면세지역(탑승동) 소담반상/별미가/공평왕돈까스/BHC/소이연남"
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "notice_date": "26.12.19",
+  "signature": "03abdac2de8c2b8914cf569d4801f196dee564a9afa8b47f4a50b03eb7dc6491"
+ },
+ "lots": [
+  {
+   "key": "parkLotMDT",
+   "id": "parkLotMDT",
+   "type": "major",
+   "station": "",
+   "lot_label": "",
+   "name": "명동 눈스퀘어(타워)",
+   "modal_title": "명동눈스퀘어[타워]",
+   "hours": "24시간",
+   "hours_note": "",
+   "address": "서울 중구 명동길 14",
+   "addresses": [
+    "서울 중구 명동길 14"
+   ],
+   "address_query": "서울 중구 명동길 14",
+   "lat": 37.563441,
+   "lng": 126.98291,
+   "coord_source": "address",
+   "coord_query": "서울 중구 명동길 14",
+   "kakao_address": "서울 중구 명동길 14",
+   "kakao_road_address": "서울 중구 명동길 14",
+   "details": [
+    {
+     "kind": "list",
+     "style": "dot",
+     "items": [
+      {
+       "text": "한국은행 교차로 방향 진입",
+       "children": [
+        {
+         "kind": "list",
+         "style": "dash",
+         "items": [
+          {
+           "text": "을지로역 방향 약 100미터 명동지하쇼핑몰센터 지하도 14번 출구 15번 출구 사이로 우회전 눈스퀘어 주차장 진입"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "list",
+     "style": "asterisk",
+     "items": [
+      {
+       "text": "유/무인 가능 주차장"
+      }
+     ]
+    },
+    {
+     "kind": "list",
+     "style": "dot",
+     "items": [
+      {
+       "text": "운영시간: 24시간"
+      }
+     ]
+    }
+   ],
+   "extra_notes": [
+    "★타워주차를 위한 엘리베이터 또는 리프트에 진입이 가능한 차량만 주차가 가능합니다.",
+    "명동눈스퀘어(타워)는 전장 4895mm, 전폭 1865mm, 전고 1490mm 이하의 차량만 주차가 가능하며, 기준에 충족하지 못하거나 차량 파손 위험이 있는 경우 주차가 제한됩니다.",
+    "명동눈스퀘어 주차장은 노면에 주차 공간이 있을 경우에는 타워 출입 불가 차량도 이용 가능합니다."
+   ],
+   "notice_date": "26.12.19",
+   "signature": "52d7d11c6d1fcf8b9276499e888b5952c71cde8b131b75d6858b4f46a4c09271"
+  },
+  {
+   "key": "parkLotUSPK",
+   "id": "parkLotUSPK",
+   "type": "major",
+   "station": "",
+   "lot_label": "",
+   "name": "우리들공원주차장",
+   "modal_title": "우리들공원주차장",
+   "hours": "24시간",
+   "hours_note": "",
+   "address": "대전 중구 중앙로 138번길 30",
+   "addresses": [
+    "대전 중구 중앙로 138번길 30"
+   ],
+   "address_query": "대전 중구 중앙로 138번길 30",
+   "lat": 36.327425,
+   "lng": 127.425458,
+   "coord_source": "address",
+   "coord_query": "대전 중구 중앙로 138번길 30",
+   "kakao_address": "대전 중구 중앙로138번길 30",
+   "kakao_road_address": "대전 중구 중앙로138번길 30",
+   "details": [
+    {
+     "kind": "list",
+     "style": "dot",
+     "items": [
+      {
+       "text": "중앙로역 진입",
+       "children": [
+        {
+         "kind": "list",
+         "style": "dash",
+         "items": [
+          {
+           "text": "우리들공원주차장은 중앙로역 3번 출구로 나와 미스터피자 방향으로 좌회전하고 다시 우회전한 곳에 위치"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "list",
+     "style": "dot",
+     "items": [
+      {
+       "text": "운영시간 : 24시간"
+      }
+     ]
+    }
+   ],
+   "extra_notes": [],
+   "notice_date": "26.12.19",
+   "signature": "9c04ebb6e54385a05276697366c973b1f98dfc05c3dce8597c187569f837aa9a"
+  },
+  {
+   "key": "parkLotTTTP",
+   "id": "parkLotTTTP",
+   "type": "major",
+   "station": "",
+   "lot_label": "",
+   "name": "트윈트리타워 주차장",
+   "modal_title": "트윈트리타워 주차장",
+   "hours": "09:00~24:00",
+   "hours_note": "",
+   "address": "서울 종로구 율곡로 6(중학동 14)",
+   "addresses": [
+    "서울 종로구 율곡로 6(중학동 14)"
+   ],
+   "address_query": "서울 종로구 율곡로 6",
+   "lat": 37.575452,
+   "lng": 126.979757,
+   "coord_source": "address",
+   "coord_query": "서울 종로구 율곡로 6",
+   "kakao_address": "서울 종로구 율곡로 6",
+   "kakao_road_address": "서울 종로구 율곡로 6",
+   "details": [
+    {
+     "kind": "list",
+     "style": "dot",
+     "items": [
+      {
+       "text": "지번주소",
+       "children": [
+        {
+         "kind": "para",
+         "text": "서울 종로구 중학동 14"
+        }
+       ]
+      },
+      {
+       "text": "도로명주소",
+       "children": [
+        {
+         "kind": "para",
+         "text": "서울 종로구 율곡로6(중학동 14)"
+        }
+       ]
+      },
+      {
+       "text": "운영시간: 09:00~24:00"
+      }
+     ]
+    },
+    {
+     "kind": "list",
+     "style": "asterisk",
+     "items": [
+      {
+       "text": "무인 가능 주차장"
+      }
+     ]
+    }
+   ],
+   "extra_notes": [
+    "★타워주차를 위한 엘리베이터 또는 리프트에 진입이 가능한 차량만 주차가 가능합니다."
+   ],
+   "notice_date": "26.12.19",
+   "signature": "6652e0afb109a3711ccbe4d8e592887bd287580740efa3d7066b6cbbf1505c45"
+  },
+  {
+   "key": "parkLotDJDSCT",
+   "id": "parkLotDJDSCT",
+   "type": "major",
+   "station": "",
+   "lot_label": "",
+   "name": "대전 둔산코어타워",
+   "modal_title": "대전 둔산코어타워",
+   "hours": "24시간",
+   "hours_note": "",
+   "address": "대전 서구 대덕대로185번길 46",
+   "addresses": [
+    "대전 서구 대덕대로185번길 46"
+   ],
+   "address_query": "대전 서구 대덕대로185번길 46",
+   "lat": 36.351116,
+   "lng": 127.37523,
+   "coord_source": "address",
+   "coord_query": "대전 서구 대덕대로185번길 46",
+   "kakao_address": "대전 서구 대덕대로185번길 46",
+   "kakao_road_address": "대전 서구 대덕대로185번길 46",
+   "details": [
+    {
+     "kind": "list",
+     "style": "dot",
+     "items": [
+      {
+       "text": "대전 서구 대덕대로185번길 46"
+      },
+      {
+       "text": "운영시간: 24시간"
+      }
+     ]
+    }
+   ],
+   "extra_notes": [
+    "★타워주차를 위한 엘리베이터 또는 리프트에 진입이 가능한 차량만 주차가 가능합니다."
+   ],
+   "notice_date": "26.12.19",
+   "signature": "1bf2f91aede4c620a2553c879938498986ef88b4d475676e2adb9ad73b6f5c75"
+  },
+  {
+   "key": "parkLotSDGG",
+   "id": "parkLotSDGG",
+   "type": "major",
+   "station": "",
+   "lot_label": "",
+   "name": "성동공고 공영주차장",
+   "modal_title": "성동공고 공영주차장",
+   "hours": "24시간",
+   "hours_note": "",
+   "address": "서울 중구 다산로 290",
+   "addresses": [
+    "서울 중구 다산로 290"
+   ],
+   "address_query": "서울 중구 다산로 290",
+   "lat": 37.569363,
+   "lng": 127.017282,
+   "coord_source": "address",
+   "coord_query": "서울 중구 다산로 290",
+   "kakao_address": "서울 중구 다산로 290",
+   "kakao_road_address": "서울 중구 다산로 290",
+   "details": [
+    {
+     "kind": "list",
+     "style": "dot",
+     "items": [
+      {
+       "text": "주소",
+       "children": [
+        {
+         "kind": "list",
+         "style": "dash",
+         "items": [
+          {
+           "text": "서울 중구 다산로 290"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "list",
+     "style": "dot",
+     "items": [
+      {
+       "text": "운영시간: 24시간"
+      }
+     ]
+    }
+   ],
+   "extra_notes": [],
+   "notice_date": "26.12.19",
+   "signature": "7ed90df0819d4610740ca356044346cbdc258510e24d2a977414b5870281aa69"
+  },
+  {
+   "key": "parkLotCAMSJU",
+   "id": "parkLotCAMSJU",
+   "type": "major",
+   "station": "",
+   "lot_label": "",
+   "name": "천안아산 미소지움",
+   "modal_title": "천안아산 미소지움",
+   "hours": "24시간",
+   "hours_note": "",
+   "address": "충남 아산시 배방읍 희망로46번길 11-9",
+   "addresses": [
+    "충남 아산시 배방읍 희망로46번길 11-9"
+   ],
+   "address_query": "충남 아산시 배방읍 희망로46번길 11-9",
+   "lat": 36.789191,
+   "lng": 127.103451,
+   "coord_source": "address",
+   "coord_query": "충남 아산시 배방읍 희망로46번길 11-9",
+   "kakao_address": "충남 아산시 배방읍 희망로46번길 11-9",
+   "kakao_road_address": "충남 아산시 배방읍 희망로46번길 11-9",
+   "details": [
+    {
+     "kind": "list",
+     "style": "dot",
+     "items": [
+      {
+       "text": "충남 아산시 배방읍 희망로46번길 11-9"
+      },
+      {
+       "text": "운영시간: 24시간"
+      }
+     ]
+    }
+   ],
+   "extra_notes": [],
+   "notice_date": "26.12.19",
+   "signature": "d001546fd0b3642b6ea511d010c31035a5ec7302b3f7907f2da2dd81cd804c77"
+  },
+  {
+   "key": "parkLotSCB",
+   "id": "parkLotSCB",
+   "type": "major",
+   "station": "",
+   "lot_label": "",
+   "name": "SC제일은행(본점)",
+   "modal_title": "SC제일은행(본점)",
+   "hours": "24시간",
+   "hours_note": "",
+   "address": "서울 종로구 종로 47",
+   "addresses": [
+    "서울 종로구 종로 47"
+   ],
+   "address_query": "서울 종로구 종로 47",
+   "lat": 37.571125,
+   "lng": 126.982439,
+   "coord_source": "address",
+   "coord_query": "서울 종로구 종로 47",
+   "kakao_address": "서울 종로구 종로 47",
+   "kakao_road_address": "서울 종로구 종로 47",
+   "details": [
+    {
+     "kind": "list",
+     "style": "dot",
+     "items": [
+      {
+       "text": "종각역에서 진입",
+       "children": [
+        {
+         "kind": "list",
+         "style": "dash",
+         "items": [
+          {
+           "text": "종각역 사거리에서 조계사 방향 약40미터 차량은 두번째 신호가 있는 횡단보도에서 유턴 약80미터 이동 제일은행 본점 주차장 진입"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "text": "조계사 교자로에서 진입",
+       "children": [
+        {
+         "kind": "list",
+         "style": "dash",
+         "items": [
+          {
+           "text": "조계사 사거리에서 종각역 2번출구 방향 약 100미터 이동 제일은행본점 주차장 진입"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "list",
+     "style": "asterisk",
+     "items": [
+      {
+       "text": "유/무인 가능 주차장"
+      }
+     ]
+    },
+    {
+     "kind": "list",
+     "style": "dot",
+     "items": [
+      {
+       "text": "운영시간 : 24시간"
+      }
+     ]
+    }
+   ],
+   "extra_notes": [],
+   "notice_date": "26.12.19",
+   "signature": "74f42730464c98dd2cd580ff1eb4f881c17dbdb26230dd9238062c9a05c24cee"
+  },
+  {
+   "key": "parkLotDGCGV",
+   "id": "parkLotDGCGV",
+   "type": "major",
+   "station": "",
+   "lot_label": "",
+   "name": "CGV 대구한일극장 *",
+   "modal_title": "CGV 대구한일극장",
+   "hours": "24시간",
+   "hours_note": "",
+   "address": "대구 중구 동성로 39",
+   "addresses": [
+    "대구 중구 동성로 39"
+   ],
+   "address_query": "대구 중구 동성로 39",
+   "lat": 35.870415,
+   "lng": 128.595324,
+   "coord_source": "address",
+   "coord_query": "대구 중구 동성로 39",
+   "kakao_address": "대구 중구 동성로 39",
+   "kakao_road_address": "대구 중구 동성로 39",
+   "details": [
+    {
+     "kind": "list",
+     "style": "dot",
+     "items": [
+      {
+       "text": "중앙로역 진입",
+       "children": [
+        {
+         "kind": "list",
+         "style": "dash",
+         "items": [
+          {
+           "text": "중앙로역에서 중구청 방향으로 약100미터 전방에서 지하 주차장으로 진입 한일극장 대구 (주차장 빌딩 지하에 위치)"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "list",
+     "style": "dot",
+     "items": [
+      {
+       "text": "운영시간 : 24시간"
+      }
+     ]
+    }
+   ],
+   "extra_notes": [
+    "유인주차장으로 서비스 제공"
+   ],
+   "notice_date": "26.12.19",
+   "signature": "0eb567251cb72022127c05c600f805112bc2080472049524ef8f32c661cd5070"
+  },
+  {
+   "key": "parkLotORKI",
+   "id": "parkLotORKI",
+   "type": "major",
+   "station": "",
+   "lot_label": "",
+   "name": "오라카이 스위츠(구 프레이져 스위츠)",
+   "modal_title": "오라카이 스위츠",
+   "hours": "08:00~23:00",
+   "hours_note": "",
+   "address": "서울 종로구 인사동 4길 18",
+   "addresses": [
+    "서울 종로구 인사동 4길 18"
+   ],
+   "address_query": "서울 종로구 인사동 4길 18",
+   "lat": 37.572995,
+   "lng": 126.987337,
+   "coord_source": "address",
+   "coord_query": "서울 종로구 인사동 4길 18",
+   "kakao_address": "서울 종로구 인사동4길 18",
+   "kakao_road_address": "서울 종로구 인사동4길 18",
+   "details": [
+    {
+     "kind": "list",
+     "style": "dot",
+     "items": [
+      {
+       "text": "안국역 진입",
+       "children": [
+        {
+         "kind": "list",
+         "style": "dash",
+         "items": [
+          {
+           "text": "안국역에서 낙원상가 방향 건국빌딩에서 우회전 진입 후 왼쪽에 프레이저 스위츠 지하 주차장"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "list",
+     "style": "dot",
+     "items": [
+      {
+       "text": "운영시간 : 08:00~23:00"
+      }
+     ]
+    }
+   ],
+   "extra_notes": [],
+   "notice_date": "26.12.19",
+   "signature": "ab84482e5a8725979e71fb72e530de3104dfb63fbc5419fcba68d7acc8e99f22"
+  },
+  {
+   "key": "parkLotDGSSL",
+   "id": "parkLotDGSSL",
+   "type": "major",
+   "station": "",
+   "lot_label": "",
+   "name": "대구 삼성생명",
+   "modal_title": "대구 삼성생명",
+   "hours": "24시간",
+   "hours_note": "",
+   "address": "대구 중구 달구벌대로 2095",
+   "addresses": [
+    "대구 중구 달구벌대로 2095"
+   ],
+   "address_query": "대구 중구 달구벌대로 2095",
+   "lat": 35.866318,
+   "lng": 128.592799,
+   "coord_source": "address",
+   "coord_query": "대구 중구 달구벌대로 2095",
+   "kakao_address": "대구 중구 달구벌대로 2095",
+   "kakao_road_address": "대구 중구 달구벌대로 2095",
+   "details": [
+    {
+     "kind": "list",
+     "style": "dot",
+     "items": [
+      {
+       "text": "대구 중구 달구벌대로 2095"
+      },
+      {
+       "text": "운영시간: 24시간"
+      }
+     ]
+    }
+   ],
+   "extra_notes": [],
+   "notice_date": "26.12.19",
+   "signature": "6db3367c20a1bf072a06aef97783cdd12a5e0256a87c7de9648d078c01867bff"
+  },
+  {
+   "key": "parkLotSTRP",
+   "id": "parkLotSTRP",
+   "type": "major",
+   "station": "",
+   "lot_label": "",
+   "name": "센트럴플레이스",
+   "modal_title": "센트럴플레이스",
+   "hours": "05:00~24:00",
+   "hours_note": "",
+   "address": "서울 중구 서소문로 50",
+   "addresses": [
+    "서울 중구 서소문로 50"
+   ],
+   "address_query": "서울 중구 서소문로 50",
+   "lat": 37.560917,
+   "lng": 126.967029,
+   "coord_source": "address",
+   "coord_query": "서울 중구 서소문로 50",
+   "kakao_address": "서울 중구 서소문로 50",
+   "kakao_road_address": "서울 중구 서소문로 50",
+   "details": [
+    {
+     "kind": "list",
+     "style": "dot",
+     "items": [
+      {
+       "text": "충정로역 진입",
+       "children": [
+        {
+         "kind": "list",
+         "style": "dash",
+         "items": [
+          {
+           "text": "센트럴플레이스는 2호선 충정로역(경기대입구) 4번 출구로 나온 곳에 위치"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "list",
+     "style": "dot",
+     "items": [
+      {
+       "text": "운영시간 : 05:00~24:00"
+      }
+     ]
+    }
+   ],
+   "extra_notes": [],
+   "notice_date": "26.12.19",
+   "signature": "43c42911ba09ae48993b79ae73b2002163c740a0ac28855834941383de57f291"
+  },
+  {
+   "key": "parkLotJJEBT",
+   "id": "parkLotJJEBT",
+   "type": "major",
+   "station": "",
+   "lot_label": "",
+   "name": "전주고속버스터미널",
+   "modal_title": "전주고속버스터미널",
+   "hours": "24시간",
+   "hours_note": "",
+   "address": "전북 전주시 덕진구 가리내로 70",
+   "addresses": [
+    "전북 전주시 덕진구 가리내로 70"
+   ],
+   "address_query": "전북 전주시 덕진구 가리내로 70",
+   "lat": 35.834494,
+   "lng": 127.129284,
+   "coord_source": "address",
+   "coord_query": "전북 전주시 덕진구 가리내로 70",
+   "kakao_address": "전북특별자치도 전주시 덕진구 가리내로 70",
+   "kakao_road_address": "전북특별자치도 전주시 덕진구 가리내로 70",
+   "details": [
+    {
+     "kind": "list",
+     "style": "dot",
+     "items": [
+      {
+       "text": "전북 전주시 덕진구 가리내로 70"
+      },
+      {
+       "text": "운영시간: 24시간"
+      }
+     ]
+    }
+   ],
+   "extra_notes": [],
+   "notice_date": "26.12.19",
+   "signature": "acb4ec92681213e340147d2f6b4ce177cea757c95e253611052576d5dd99f530"
+  },
+  {
+   "key": "parkLotOPSA",
+   "id": "parkLotOPSA",
+   "type": "major",
+   "station": "",
+   "lot_label": "",
+   "name": "오피시아",
+   "modal_title": "오피시아",
+   "hours": "07:00~23:00",
+   "hours_note": "",
+   "address": "서울 종로구 새문안로 92(지하2~5층)",
+   "addresses": [
+    "서울 종로구 새문안로 92(지하2~5층)"
+   ],
+   "address_query": "서울 종로구 새문안로 92",
+   "lat": 37.5697,
+   "lng": 126.974908,
+   "coord_source": "address",
+   "coord_query": "서울 종로구 새문안로 92",
+   "kakao_address": "서울 종로구 새문안로 92",
+   "kakao_road_address": "서울 종로구 새문안로 92",
+   "details": [
+    {
+     "kind": "list",
+     "style": "dot",
+     "items": [
+      {
+       "text": "광화문 사거리 진입",
+       "children": [
+        {
+         "kind": "list",
+         "style": "dash",
+         "items": [
+          {
+           "text": "광화문사거리에서 시청 방향 동아면세점 골목으로 우회전 약20미터에서 일방통행 길로 우회전 약10미터 전방 삼거리에서 좌회전 오피시아 지하 주차장"
+          },
+          {
+           "text": "광화문사거리 방향으로 신한은행 골목으로 우회전 약 20미터에서 좌회전 오피시아 지하 주차장"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "list",
+     "style": "dot",
+     "items": [
+      {
+       "text": "운영시간 : 07:00~23:00"
+      }
+     ]
+    }
+   ],
+   "extra_notes": [
+    "오피시아 주차장은 지하5층 주차 요원 지시에 따라 리프트/노면 주차 이용이 가능합니다."
+   ],
+   "notice_date": "26.12.19",
+   "signature": "86ba02993f0d1bd42737a2d4ed622cbdf44a0eb476cec0bbd1d159ebe9873535"
+  },
+  {
+   "key": "parkLotNCDHUD",
+   "id": "parkLotNCDHUD",
+   "type": "major",
+   "station": "",
+   "lot_label": "",
+   "name": "NC백화점 해운대점",
+   "modal_title": "NC백화점 해운대점",
+   "hours": "24시간",
+   "hours_note": "",
+   "address": "부산 해운대구 해운대로 813",
+   "addresses": [
+    "부산 해운대구 해운대로 813"
+   ],
+   "address_query": "부산 해운대구 해운대로 813",
+   "lat": 35.170609,
+   "lng": 129.177076,
+   "coord_source": "address",
+   "coord_query": "부산 해운대구 해운대로 813",
+   "kakao_address": "부산 해운대구 해운대로 813",
+   "kakao_road_address": "부산 해운대구 해운대로 813",
+   "details": [
+    {
+     "kind": "list",
+     "style": "dot",
+     "items": [
+      {
+       "text": "부산 해운대구 해운대로 813"
+      },
+      {
+       "text": "운영시간: 24시간"
+      }
+     ]
+    }
+   ],
+   "extra_notes": [],
+   "notice_date": "26.12.19",
+   "signature": "1d8e9bd5d42ee41c3920058013bf04f9393fefffa046ba7006de79953c8f7f86"
+  },
+  {
+   "key": "parkLotYDPP",
+   "id": "parkLotYDPP",
+   "type": "major",
+   "station": "",
+   "lot_label": "",
+   "name": "영등포 주차장",
+   "modal_title": "영등포 주차장",
+   "hours": "24시간",
+   "hours_note": "",
+   "address": "서울 영등포구 영등포동4가 442-2",
+   "addresses": [
+    "서울 영등포구 영등포동4가 442-2"
+   ],
+   "address_query": "서울 영등포구 영등포동4가 442-2",
+   "lat": 37.516102,
+   "lng": 126.902963,
+   "coord_source": "address",
+   "coord_query": "서울 영등포구 영등포동4가 442-2",
+   "kakao_address": "서울 영등포구 영등포동4가 442-2",
+   "kakao_road_address": "",
+   "details": [
+    {
+     "kind": "list",
+     "style": "dot",
+     "items": [
+      {
+       "text": "서울 영등포구 영등포동4가 442-2"
+      },
+      {
+       "text": "운영시간: 24시간"
+      }
+     ]
+    }
+   ],
+   "extra_notes": [],
+   "notice_date": "26.12.19",
+   "signature": "81f7d7b15f9a673e1e1e06257677a7bd8e9332265396f7e56c21b9bbf3de203b"
+  },
+  {
+   "key": "parkLotLTWDABS",
+   "id": "parkLotLTWDABS",
+   "type": "major",
+   "station": "",
+   "lot_label": "",
+   "name": "롯데월드 어드벤처 부산",
+   "modal_title": "롯데월드 어드벤처 부산",
+   "hours": "09:30~20:00",
+   "hours_note": "",
+   "address": "부산 기장군 기장읍 동부산관광로 42",
+   "addresses": [
+    "부산 기장군 기장읍 동부산관광로 42"
+   ],
+   "address_query": "부산 기장군 기장읍 동부산관광로 42",
+   "lat": 35.196113,
+   "lng": 129.213345,
+   "coord_source": "address",
+   "coord_query": "부산 기장군 기장읍 동부산관광로 42",
+   "kakao_address": "부산 기장군 기장읍 동부산관광로 42",
+   "kakao_road_address": "부산 기장군 기장읍 동부산관광로 42",
+   "details": [
+    {
+     "kind": "list",
+     "style": "dot",
+     "items": [
+      {
+       "text": "부산 기장군 기장읍 동부산관광로 42"
+      },
+      {
+       "text": "운영시간: 09:30~20:00"
+      }
+     ]
+    }
+   ],
+   "extra_notes": [],
+   "notice_date": "26.12.19",
+   "signature": "8a74964ef6195061f52dc5d7d13987fca2ab16dcaf0ad5aa7767d21e50c48b1e"
+  },
+  {
+   "key": "parkLotSDHJB",
+   "id": "parkLotSDHJB",
+   "type": "major",
+   "station": "",
+   "lot_label": "",
+   "name": "사당현진빌딩",
+   "modal_title": "사당현진빌딩",
+   "hours": "07:00~23:00 (월~금)",
+   "hours_note": "",
+   "address": "서울 동작구 동작대로 59",
+   "addresses": [
+    "서울 동작구 동작대로 59"
+   ],
+   "address_query": "서울 동작구 동작대로 59",
+   "lat": 37.482011,
+   "lng": 126.981487,
+   "coord_source": "address",
+   "coord_query": "서울 동작구 동작대로 59",
+   "kakao_address": "서울 동작구 동작대로 59",
+   "kakao_road_address": "서울 동작구 동작대로 59",
+   "details": [
+    {
+     "kind": "list",
+     "style": "dot",
+     "items": [
+      {
+       "text": "이수역 교차로 진입",
+       "children": [
+        {
+         "kind": "para",
+         "text": "사당역 교차로 방향으로 약 500미터 이동 그랜드웨딩홀 건물 뒤쪽 주차장으로 진입 사당현진빌딩 주차장"
+        }
+       ]
+      },
+      {
+       "text": "사당역 교차로 진입",
+       "children": [
+        {
+         "kind": "para",
+         "text": "이수역 교차로 방향으로 약600미터 이동 왼쪽방향에 그랜드 웨딩홀 건물 뒤쪽 주차장 진입 사당현진빌딩 주차장"
+        }
+       ]
+      },
+      {
+       "text": "운영시간: 07:00~23:00 (월~금)"
+      }
+     ]
+    }
+   ],
+   "extra_notes": [],
+   "notice_date": "26.12.19",
+   "signature": "3c4f1a8366b154a67240a6152b7463c20ccce1072e995f110163d6c7c97e7384"
+  },
+  {
+   "key": "parkLotLYPS12",
+   "id": "parkLotLYPS12",
+   "type": "major",
+   "station": "",
+   "lot_label": "",
+   "name": "로얄팰리스 서면 1차, 2차",
+   "modal_title": "로얄팰리스 서면 1차, 2차",
+   "hours": "24시간",
+   "hours_note": "",
+   "address": "부산 부산진구 신천대로 65번길 9",
+   "addresses": [
+    "부산 부산진구 신천대로 65번길 9"
+   ],
+   "address_query": "부산 부산진구 신천대로 65번길 9",
+   "lat": 35.149803,
+   "lng": 129.058293,
+   "coord_source": "address",
+   "coord_query": "부산 부산진구 신천대로 65번길 9",
+   "kakao_address": "부산 부산진구 신천대로65번길 9",
+   "kakao_road_address": "부산 부산진구 신천대로65번길 9",
+   "details": [
+    {
+     "kind": "list",
+     "style": "dot",
+     "items": [
+      {
+       "text": "부산 부산진구 신천대로 65번길 9"
+      },
+      {
+       "text": "운영시간: 24시간"
+      }
+     ]
+    }
+   ],
+   "extra_notes": [],
+   "notice_date": "26.12.19",
+   "signature": "3618f893b959f0a184f7aceda598f962ede95853c347cdeff9ee0deb5d126013"
+  },
+  {
+   "key": "parkLotSRDWIP",
+   "id": "parkLotSRDWIP",
+   "type": "major",
+   "station": "",
+   "lot_label": "",
+   "name": "선릉역 대우아이빌 주차장",
+   "modal_title": "선릉역 대우아이빌 주차장",
+   "hours": "00:00~23:00",
+   "hours_note": "",
+   "address": "서울 강남구 테헤란로 64길 9",
+   "addresses": [
+    "서울 강남구 테헤란로 64길 9"
+   ],
+   "address_query": "서울 강남구 테헤란로 64길 9",
+   "lat": 37.504495,
+   "lng": 127.051585,
+   "coord_source": "address",
+   "coord_query": "서울 강남구 테헤란로 64길 9",
+   "kakao_address": "서울 강남구 테헤란로64길 9",
+   "kakao_road_address": "서울 강남구 테헤란로64길 9",
+   "details": [
+    {
+     "kind": "list",
+     "style": "dot",
+     "items": [
+      {
+       "text": "서울 강남구 테헤란로 64길 9"
+      },
+      {
+       "text": "운영시간: 00:00~23:00"
+      }
+     ]
+    }
+   ],
+   "extra_notes": [],
+   "notice_date": "26.12.19",
+   "signature": "4a2975fb10a0715565a5f529e5b639834f143d49214f3627138d677b1e3eb96d"
+  },
+  {
+   "key": "parkLotPRDIS",
+   "id": "parkLotPRDIS",
+   "type": "major",
+   "station": "",
+   "lot_label": "",
+   "name": "파라다이스주차장",
+   "modal_title": "파라다이스주차장",
+   "hours": "24시간",
+   "hours_note": "",
+   "address": "포항 남구 중흥로70번길 7-7",
+   "addresses": [
+    "포항 남구 중흥로70번길 7-7"
+   ],
+   "address_query": "포항 남구 중흥로70번길 7-7",
+   "lat": 36.01201,
+   "lng": 129.350342,
+   "coord_source": "address",
+   "coord_query": "포항 남구 중흥로70번길 7-7",
+   "kakao_address": "경북 포항시 남구 중흥로70번길 7-7",
+   "kakao_road_address": "경북 포항시 남구 중흥로70번길 7-7",
+   "details": [
+    {
+     "kind": "list",
+     "style": "dot",
+     "items": [
+      {
+       "text": "포항 남구 중흥로70번길 7-7"
+      },
+      {
+       "text": "운영시간: 24시간"
+      }
+     ]
+    }
+   ],
+   "extra_notes": [],
+   "notice_date": "26.12.19",
+   "signature": "3ff3106f39655af68bc5ecd9667402873990ca606fc4eee46fb556c46b197cd0"
+  },
+  {
+   "key": "parkLotDCTW",
+   "id": "parkLotDCTW",
+   "type": "major",
+   "station": "",
+   "lot_label": "",
+   "name": "대치타워 주차장",
+   "modal_title": "대치타워 주차장",
+   "hours": "08:00~21:00",
+   "hours_note": "",
+   "address": "서울시 강남구 테헤란로 424",
+   "addresses": [
+    "서울시 강남구 테헤란로 424"
+   ],
+   "address_query": "서울시 강남구 테헤란로 424",
+   "lat": 37.505493,
+   "lng": 127.053468,
+   "coord_source": "address",
+   "coord_query": "서울시 강남구 테헤란로 424",
+   "kakao_address": "서울 강남구 테헤란로 424",
+   "kakao_road_address": "서울 강남구 테헤란로 424",
+   "details": [
+    {
+     "kind": "list",
+     "style": "dot",
+     "items": [
+      {
+       "text": "서울시 강남구 테헤란로 424"
+      },
+      {
+       "text": "운영시간: 08:00~21:00"
+      }
+     ]
+    }
+   ],
+   "extra_notes": [
+    "★타워주차를 위한 엘리베이터 또는 리프트에 진입이 가능한 차량만 주차가 가능합니다."
+   ],
+   "notice_date": "26.12.19",
+   "signature": "51632e0f3abd7279ec13328c2725a16bf64b4bc4b450899b40434e126bb45296"
+  },
+  {
+   "key": "parkLotNHSND",
+   "id": "parkLotNHSND",
+   "type": "major",
+   "station": "",
+   "lot_label": "",
+   "name": "농협은행 성남동지점",
+   "modal_title": "농협은행 성남동지점",
+   "hours": "01:00~24:00",
+   "hours_note": "",
+   "address": "울산 중구 새즈믄해거리 28(성남동)",
+   "addresses": [
+    "울산 중구 새즈믄해거리 28(성남동)"
+   ],
+   "address_query": "울산 중구 새즈믄해거리 28",
+   "lat": 35.556302,
+   "lng": 129.320502,
+   "coord_source": "keyword",
+   "coord_query": "농협은행 성남동지점",
+   "kakao_address": "울산 중구 성남동 62-3",
+   "kakao_road_address": "울산 중구 동헌앞길 28",
+   "details": [
+    {
+     "kind": "list",
+     "style": "dot",
+     "items": [
+      {
+       "text": "울산 중구 새즈믄해거리 28(성남동)"
+      },
+      {
+       "text": "운영시간: 01:00~24:00"
+      }
+     ]
+    },
+    {
+     "kind": "list",
+     "style": "asterisk",
+     "items": [
+      {
+       "text": "무인 가능 주차장"
+      }
+     ]
+    }
+   ],
+   "extra_notes": [],
+   "notice_date": "26.12.19",
+   "signature": "13924719c356ede7564c501d2aff08137bf2f8c43a79a3c0498689f430feda75"
+  },
+  {
+   "key": "parkLotICOSS",
+   "id": "parkLotICOSS",
+   "type": "major",
+   "station": "",
+   "lot_label": "",
+   "name": "아이콘삼성 *",
+   "modal_title": "아이콘삼성",
+   "hours": "24시간",
+   "hours_note": "",
+   "address": "서울 강남구 삼성로 511",
+   "addresses": [
+    "서울 강남구 삼성로 511"
+   ],
+   "address_query": "서울 강남구 삼성로 511",
+   "lat": 37.507664,
+   "lng": 127.055578,
+   "coord_source": "address",
+   "coord_query": "서울 강남구 삼성로 511",
+   "kakao_address": "서울 강남구 삼성로 511",
+   "kakao_road_address": "서울 강남구 삼성로 511",
+   "details": [
+    {
+     "kind": "list",
+     "style": "dot",
+     "items": [
+      {
+       "text": "포스코사거리 진입",
+       "children": [
+        {
+         "kind": "para",
+         "text": "포스코사거리에서 약50미터 전방 신호가 있는 사거리에서 좌회전 골목 왕복 2차선도로 진입 후 약 15미터 첫번째 사거리 (김갑순 공인중개사) 좌회전 아이콘삼성 지하 주차장"
+        }
+       ]
+      },
+      {
+       "text": "아이콘삼성 입점 주요업체",
+       "children": [
+        {
+         "kind": "para",
+         "text": "탐앤탐스 오크라지점, 한국오라클, ING생명"
+        }
+       ]
+      },
+      {
+       "text": "운영시간: 24시간"
+      }
+     ]
+    }
+   ],
+   "extra_notes": [
+    "유인주차장으로 서비스 제공"
+   ],
+   "notice_date": "26.12.19",
+   "signature": "308fa1dc8de13759f1631af8af045de63a858783e331acc910c62d0ccc652c36"
+  },
+  {
+   "key": "parkLotGADS",
+   "id": "parkLotGADS",
+   "type": "major",
+   "station": "",
+   "lot_label": "",
+   "name": "금아드림스퀘어",
+   "modal_title": "금아드림스퀘어",
+   "hours": "24시간",
+   "hours_note": "",
+   "address": "울산 울주군 삼남읍 도호길 31",
+   "addresses": [
+    "울산 울주군 삼남읍 도호길 31"
+   ],
+   "address_query": "울산 울주군 삼남읍 도호길 31",
+   "lat": 35.548608,
+   "lng": 129.139212,
+   "coord_source": "address",
+   "coord_query": "울산 울주군 삼남읍 도호길 31",
+   "kakao_address": "울산 울주군 삼남읍 도호길 31",
+   "kakao_road_address": "울산 울주군 삼남읍 도호길 31",
+   "details": [
+    {
+     "kind": "list",
+     "style": "dash",
+     "items": [
+      {
+       "text": "울산 울주군 삼남읍 도호길 31"
+      },
+      {
+       "text": "운영시간: 24시간"
+      }
+     ]
+    }
+   ],
+   "extra_notes": [],
+   "notice_date": "26.12.19",
+   "signature": "163e8e3d73a70d43a9bd5d5cd58a1eccddb86b3044a6de770fbe81a3a1d5456e"
+  },
+  {
+   "key": "parkLotTBD",
+   "id": "parkLotTBD",
+   "type": "major",
+   "station": "",
+   "lot_label": "",
+   "name": "탑빌딩",
+   "modal_title": "탑빌딩",
+   "hours": "평일 08:00~22:00 / 휴일(토, 일) 11:00~15:00",
+   "hours_note": "",
+   "address": "경기도 성남시 분당구 성남대로 926번길 10",
+   "addresses": [
+    "경기도 성남시 분당구 성남대로 926번길 10"
+   ],
+   "address_query": "경기도 성남시 분당구 성남대로 926번길 10",
+   "lat": 37.412573,
+   "lng": 127.129892,
+   "coord_source": "address",
+   "coord_query": "경기도 성남시 분당구 성남대로 926번길 10",
+   "kakao_address": "경기 성남시 분당구 성남대로926번길 10",
+   "kakao_road_address": "경기 성남시 분당구 성남대로926번길 10",
+   "details": [
+    {
+     "kind": "list",
+     "style": "dot",
+     "items": [
+      {
+       "text": "야탑역 진입",
+       "children": [
+        {
+         "kind": "list",
+         "style": "dash",
+         "items": [
+          {
+           "text": "야탑역 1번 출구로 진입 정면에서 좌측에 보이는 건물 탑빌딩 주차장(1층에는 투썸플레이스 커피숍 확인)"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "list",
+     "style": "dot",
+     "items": [
+      {
+       "text": "운영시간 :",
+       "children": [
+        {
+         "kind": "list",
+         "style": "dash",
+         "items": [
+          {
+           "text": "평일 08:00~22:00"
+          },
+          {
+           "text": "휴일(토, 일) 11:00~15:00"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "extra_notes": [],
+   "notice_date": "26.12.19",
+   "signature": "d123f244c6240d27dc42bc0f250d9fa873f8eb60377a29247cef8ad592da60bb"
+  },
+  {
+   "key": "parkLotSUTS2:2주차장",
+   "id": "parkLotSUTS2",
+   "type": "ktx",
+   "station": "서울역",
+   "lot_label": "2주차장",
+   "name": "서울역 2주차장",
+   "modal_title": "서울역",
+   "hours": "24시간",
+   "hours_note": "",
+   "address": "서울 용산구 청파로 378(지하공항철도)",
+   "addresses": [
+    "서울 용산구 청파로 378(지하공항철도)"
+   ],
+   "address_query": "서울 용산구 청파로 378",
+   "lat": 37.549118,
+   "lng": 126.970484,
+   "coord_source": "address",
+   "coord_query": "서울 용산구 청파로 378",
+   "kakao_address": "서울 용산구 청파로 378",
+   "kakao_road_address": "서울 용산구 청파로 378",
+   "details": [
+    {
+     "kind": "list",
+     "style": "dot",
+     "items": [
+      {
+       "text": "서울역 서부역 진입",
+       "children": [
+        {
+         "kind": "list",
+         "style": "dash",
+         "items": [
+          {
+           "text": "서부역쪽이며, 코레일 공항철도 지하로 진입 하이파킹 서울역지점 (서부역(서울역)을 정면으로 보면 숙명여자 대학교 방향으로 위치)"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "text": "주변건물",
+       "children": [
+        {
+         "kind": "list",
+         "style": "dash",
+         "items": [
+          {
+           "text": "코레일 관광사업본부, 한국철도 시설공단 수도권 본부, 서울고속철도 열차 승무원 사업소"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "list",
+     "style": "asterisk",
+     "items": [
+      {
+       "text": "무인 가능 주차장"
+      }
+     ]
+    },
+    {
+     "kind": "list",
+     "style": "dot",
+     "items": [
+      {
+       "text": "운영시간 :",
+       "children": [
+        {
+         "kind": "list",
+         "style": "dash",
+         "items": [
+          {
+           "text": "2주차장: 24시간"
+          },
+          {
+           "text": "3주차장: 07:00~23:00"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "extra_notes": [],
+   "notice_date": "26.12.19",
+   "signature": "74d8acb5801f137d89715f1c6c67eca6367acd2719eba63d289e875535c20c8d"
+  },
+  {
+   "key": "parkLotSUTS2:1롯데마트 주차장",
+   "id": "parkLotSUTS2",
+   "type": "ktx",
+   "station": "서울역",
+   "lot_label": "1롯데마트 주차장",
+   "name": "서울역 1롯데마트 주차장",
+   "modal_title": "서울역",
+   "hours": "",
+   "hours_note": "2주차장: 24시간 / 3주차장: 07:00~23:00",
+   "address": "서울 중구 한강대로 405",
+   "addresses": [
+    "서울 중구 한강대로 405"
+   ],
+   "address_query": "서울 중구 한강대로 405",
+   "lat": 37.55473,
+   "lng": 126.969526,
+   "coord_source": "address",
+   "coord_query": "서울 중구 한강대로 405",
+   "kakao_address": "서울 중구 한강대로 405",
+   "kakao_road_address": "서울 중구 한강대로 405",
+   "details": [
+    {
+     "kind": "list",
+     "style": "dot",
+     "items": [
+      {
+       "text": "서울역 서부역 진입",
+       "children": [
+        {
+         "kind": "list",
+         "style": "dash",
+         "items": [
+          {
+           "text": "서부역쪽이며, 코레일 공항철도 지하로 진입 하이파킹 서울역지점 (서부역(서울역)을 정면으로 보면 숙명여자 대학교 방향으로 위치)"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "text": "주변건물",
+       "children": [
+        {
+         "kind": "list",
+         "style": "dash",
+         "items": [
+          {
+           "text": "코레일 관광사업본부, 한국철도 시설공단 수도권 본부, 서울고속철도 열차 승무원 사업소"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "list",
+     "style": "asterisk",
+     "items": [
+      {
+       "text": "무인 가능 주차장"
+      }
+     ]
+    },
+    {
+     "kind": "list",
+     "style": "dot",
+     "items": [
+      {
+       "text": "운영시간 :",
+       "children": [
+        {
+         "kind": "list",
+         "style": "dash",
+         "items": [
+          {
+           "text": "2주차장: 24시간"
+          },
+          {
+           "text": "3주차장: 07:00~23:00"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "extra_notes": [],
+   "notice_date": "26.12.19",
+   "signature": "2ae2d3bdaef1c3b302db704aabb85cd3205d311f67fc14ad03ffafadf8148a83"
+  },
+  {
+   "key": "parkLotGMTS2:C주차장",
+   "id": "parkLotGMTS2",
+   "type": "ktx",
+   "station": "광명역",
+   "lot_label": "C주차장",
+   "name": "광명역 C주차장",
+   "modal_title": "광명역",
+   "hours": "24시간",
+   "hours_note": "",
+   "address": "경기 광명시 광명역로 21",
+   "addresses": [
+    "경기 광명시 광명역로 21"
+   ],
+   "address_query": "경기 광명시 광명역로 21",
+   "lat": 37.416364,
+   "lng": 126.884877,
+   "coord_source": "address",
+   "coord_query": "경기 광명시 광명역로 21",
+   "kakao_address": "경기 광명시 광명역로 21",
+   "kakao_road_address": "경기 광명시 광명역로 21",
+   "details": [
+    {
+     "kind": "list",
+     "style": "dot",
+     "items": [
+      {
+       "text": "운영시간 : 24시간"
+      }
+     ]
+    }
+   ],
+   "extra_notes": [],
+   "notice_date": "26.12.19",
+   "signature": "3b888b3277c243fe301e815300c8de8a3333e1efe4cae34d024e53220f564cb1"
+  },
+  {
+   "key": "parkLotGMTS2:D주차장",
+   "id": "parkLotGMTS2",
+   "type": "ktx",
+   "station": "광명역",
+   "lot_label": "D주차장",
+   "name": "광명역 D주차장",
+   "modal_title": "광명역",
+   "hours": "24시간",
+   "hours_note": "",
+   "address": "경기 광명시 서독로 392",
+   "addresses": [
+    "경기 광명시 서독로 392"
+   ],
+   "address_query": "경기 광명시 서독로 392",
+   "lat": 37.413399,
+   "lng": 126.883146,
+   "coord_source": "address",
+   "coord_query": "경기 광명시 서독로 392",
+   "kakao_address": "경기 광명시 서독로 392",
+   "kakao_road_address": "경기 광명시 서독로 392",
+   "details": [
+    {
+     "kind": "list",
+     "style": "dot",
+     "items": [
+      {
+       "text": "운영시간 : 24시간"
+      }
+     ]
+    }
+   ],
+   "extra_notes": [],
+   "notice_date": "26.12.19",
+   "signature": "ec36b672bf4c2a66cb08bd779f1eb8ae4ddfe7e82ce799161fceff068200291c"
+  },
+  {
+   "key": "parkLotUSTS2:B주차장",
+   "id": "parkLotUSTS2",
+   "type": "ktx",
+   "station": "울산역",
+   "lot_label": "B주차장",
+   "name": "울산역 B주차장",
+   "modal_title": "울산역",
+   "hours": "24시간",
+   "hours_note": "",
+   "address": "울산 울주군 삼남면 울산역로 177",
+   "addresses": [
+    "울산 울주군 삼남면 울산역로 177"
+   ],
+   "address_query": "울산 울주군 삼남면 울산역로 177",
+   "lat": 35.551499,
+   "lng": 129.138632,
+   "coord_source": "address",
+   "coord_query": "울산 울주군 삼남면 울산역로 177",
+   "kakao_address": "울산 울주군 삼남읍 울산역로 177",
+   "kakao_road_address": "울산 울주군 삼남읍 울산역로 177",
+   "details": [
+    {
+     "kind": "list",
+     "style": "dot",
+     "items": [
+      {
+       "text": "운영시간 : 24시간"
+      }
+     ]
+    }
+   ],
+   "extra_notes": [],
+   "notice_date": "26.12.19",
+   "signature": "802a138a3dd0b2d6c086db2d2fb66435e6b54034de411711bb0e34b0c8dc8fca"
+  },
+  {
+   "key": "parkLotBSTS:초량동 주차장",
+   "id": "parkLotBSTS",
+   "type": "ktx",
+   "station": "부산역",
+   "lot_label": "초량동 주차장",
+   "name": "부산역 초량동 주차장",
+   "modal_title": "부산역",
+   "hours": "24시간",
+   "hours_note": "",
+   "address": "부산시 동구 초량동 285-2",
+   "addresses": [
+    "부산시 동구 초량동 285-2"
+   ],
+   "address_query": "부산시 동구 초량동 285-2",
+   "lat": 35.119412,
+   "lng": 129.038496,
+   "coord_source": "address",
+   "coord_query": "부산시 동구 초량동 285-2",
+   "kakao_address": "부산 동구 초량동 285-2",
+   "kakao_road_address": "",
+   "details": [
+    {
+     "kind": "list",
+     "style": "dot",
+     "items": [
+      {
+       "text": "지번주소",
+       "children": [
+        {
+         "kind": "para",
+         "text": "부산시 동구 초량동 285-2"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "list",
+     "style": "asterisk",
+     "items": [
+      {
+       "text": "무인 가능 주차장"
+      }
+     ]
+    },
+    {
+     "kind": "list",
+     "style": "dot",
+     "items": [
+      {
+       "text": "운영시간: 24시간"
+      }
+     ]
+    }
+   ],
+   "extra_notes": [],
+   "notice_date": "26.12.19",
+   "signature": "bf217c1569265790e99abad736195785acaeda54509580344f9e887a5f232453"
+  },
+  {
+   "key": "parkLotGSTS2:후면 주차장",
+   "id": "parkLotGSTS2",
+   "type": "ktx",
+   "station": "광주송정역",
+   "lot_label": "후면 주차장",
+   "name": "광주송정역 후면 주차장",
+   "modal_title": "광주송정역",
+   "hours": "24시간",
+   "hours_note": "",
+   "address": "광주광역시 광산구 송정동 945",
+   "addresses": [
+    "광주광역시 광산구 송정동 945"
+   ],
+   "address_query": "광주광역시 광산구 송정동 945",
+   "lat": 35.136398,
+   "lng": 126.787864,
+   "coord_source": "address",
+   "coord_query": "광주광역시 광산구 송정동 945",
+   "kakao_address": "전남광주통합특별시 광산구 송정동 945",
+   "kakao_road_address": "",
+   "details": [
+    {
+     "kind": "list",
+     "style": "dot",
+     "items": [
+      {
+       "text": "운영시간 : 24시간"
+      }
+     ]
+    }
+   ],
+   "extra_notes": [],
+   "notice_date": "26.12.19",
+   "signature": "0b1d2363c28011b84f202155a848086c2086f07d63e6683bdd7060a99e0376d2"
+  }
+ ]
+}
