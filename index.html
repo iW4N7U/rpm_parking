@@ -26,12 +26,15 @@
     display: flex; align-items: center; justify-content: space-between; gap: 8px;
     padding: 11px 14px; border-bottom: 1px solid var(--line); background: #fff; flex-shrink: 0;
   }
-  .panel-bar-title { font-size: 15px; font-weight: 800; display: flex; align-items: center; gap: 6px; }
+  .panel-bar-title {
+    font-size: 15px; font-weight: 800; display: flex; align-items: center; gap: 6px;
+    min-width: 0; white-space: nowrap;
+  }
   .panel-count {
     font-size: 11px; font-weight: 700; padding: 2px 7px; border-radius: 999px;
-    background: #fef3c7; color: #b45309;
+    background: #fef3c7; color: #b45309; flex-shrink: 0;
   }
-  .panel-bar-right { display: flex; align-items: center; gap: 6px; }
+  .panel-bar-right { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
   .panel-collapse-btn {
     display: inline-flex; align-items: center; justify-content: center;
     width: 34px; height: 32px; padding: 0; border-radius: 8px;
@@ -39,16 +42,16 @@
     font-size: 13px; font-weight: 900; line-height: 1; cursor: pointer; flex-shrink: 0;
   }
   .panel-collapse-btn:active { background: #e2e8f0; }
+  .guide-mini-btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 3px;
+    height: 32px; padding: 0 9px; border-radius: 8px;
+    border: 1px solid #bfdbfe; background: #eff6ff; color: #1e40af;
+    font-family: inherit; font-size: 12.5px; font-weight: 800; line-height: 1;
+    white-space: nowrap; flex-shrink: 0; cursor: pointer;
+  }
+  .guide-mini-btn:active { background: #dbeafe; }
 
   .panel-body { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; }
-  .guide-btn {
-    margin: 10px 12px 6px; padding: 11px 12px; min-height: 44px; flex-shrink: 0;
-    border: 1px solid #bfdbfe; border-radius: 10px; background: #eff6ff; color: #1e40af;
-    font-family: inherit; font-size: 13.5px; font-weight: 800; text-align: left; cursor: pointer;
-    display: flex; align-items: center; justify-content: space-between; gap: 8px;
-  }
-  .guide-btn:active { background: #dbeafe; }
-  .guide-btn .go { font-size: 12px; font-weight: 700; color: #1d4ed8; white-space: nowrap; }
 
   /* ===== 장소·주소 검색 ===== */
   .search-section { padding: 10px 12px 8px; border-bottom: 1px solid var(--line); background: #fff; flex-shrink: 0; }
@@ -118,13 +121,13 @@
   .lot-line1 .hours.missing { color: #9ca3af; font-weight: 600; }
   .lot-line2 { font-size: 12.5px; color: #4b5563; margin-top: 3px; line-height: 1.45; word-break: break-word; }
   .lot-toggle {
-    display: inline-flex; align-items: center; gap: 4px; margin-top: 5px; padding: 4px 0;
+    display: inline-flex; align-items: center; gap: 4px; margin-top: 3px; padding: 6px 0;
     border: none; background: transparent; font-family: inherit; cursor: pointer;
-    font-size: 12.5px; font-weight: 800; color: #1d4ed8; min-height: 28px;
+    font-size: 13px; font-weight: 800; color: #1d4ed8; min-height: 36px;
+    text-align: left;
   }
-  .lot-toggle .notice-ymd { color: #6b7280; font-weight: 600; font-size: 11.5px; }
-  .lot-detail { display: none; margin-top: 4px; padding-top: 8px; border-top: 1px dashed #cbd5e1; }
-  .lot-detail.open { display: block; }
+  .lot-toggle .toggle-arrow { font-size: 11px; color: #1d4ed8; }
+  .lot-toggle .notice-ymd { color: #6b7280; font-weight: 600; font-size: 12px; }
   .lot-extras { margin-bottom: 6px; }
   .lot-extra-line {
     font-size: 12.5px; font-weight: 700; color: #b45309; line-height: 1.5;
@@ -380,6 +383,34 @@
   .sheet-source { margin-top: 12px; padding-top: 10px; border-top: 1px dashed var(--line); font-size: 11px; color: #9ca3af; word-break: break-all; }
   .sheet-source a { color: #6b7280; }
 
+  /* ===== 주차장 상세안내 모달 ===== */
+  .lot-modal-box { max-width: 520px; max-height: 88vh; }
+  .lot-modal-head { align-items: flex-start; }
+  .lot-modal-title-wrap { min-width: 0; flex: 1; }
+  .sheet-head .lot-modal-name {
+    margin: 0; font-size: 17px; font-weight: 800; line-height: 1.35;
+    color: #111827; word-break: break-word;
+  }
+  .lot-modal-tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 7px; }
+  .lot-modal-chip {
+    display: inline-flex; align-items: center; gap: 3px; padding: 3px 8px; border-radius: 999px;
+    font-size: 12px; font-weight: 800; line-height: 1.4; white-space: nowrap;
+  }
+  .lot-modal-chip.hours { background: #eff6ff; color: #1e3a8a; }
+  .lot-modal-chip.hours.missing { background: #f3f4f6; color: #6b7280; }
+  .lot-modal-chip.notice { background: #fef3c7; color: #b45309; }
+  .lot-modal-addr {
+    margin: 0 0 10px; padding-bottom: 10px; border-bottom: 1px solid var(--line);
+    font-size: 13.5px; font-weight: 700; color: #374151; line-height: 1.5; word-break: break-word;
+  }
+  .lot-modal-body .lot-extra-line { font-size: 13px; line-height: 1.55; }
+  .lot-modal-body .blk-para { font-size: 13.5px; line-height: 1.65; }
+  .lot-modal-body .blk-list li { font-size: 13.5px; line-height: 1.65; }
+  .lot-modal-body .blk-list li > .blk-list > li,
+  .lot-modal-body .blk-list li > p { font-size: 12.5px; }
+  .lot-modal-body .blk-head.blk-h5 { font-size: 14px; }
+  .lot-modal-body .blk-head.blk-h4 { font-size: 15px; }
+
   .warn-banner {
     display: none; padding: 14px 16px; background: #fef2f2; color: #991b1b; font-size: 13px;
     border-bottom: 1px solid #fecaca; line-height: 1.5;
@@ -390,10 +421,29 @@
     .layout { flex-direction: column-reverse; }
     .sidebar { width: 100%; height: 50%; border-right: none; border-top: 1px solid var(--line); }
     .map-wrap { height: 50%; }
+    .panel-bar { padding: 9px 12px; }
+    .panel-bar-title { font-size: 14.5px; }
+    .guide-mini-btn { height: 34px; padding: 0 10px; font-size: 13px; }
+    .panel-collapse-btn { height: 34px; }
     .lot-list { padding: 4px 10px 10px; }
+    .lot-line1 { font-size: 14.5px; }
+    .lot-line2 { font-size: 13px; }
+    .lot-toggle { font-size: 13.5px; min-height: 40px; }
+    .lot-toggle .notice-ymd { font-size: 12.5px; }
     .pk-info-card { width: 280px; }
     .search-section { padding: 8px 10px 7px; }
     .search-results { max-height: 120px; }
+    .sheet-modal { padding: 10px; }
+    .lot-modal-box { max-height: 90vh; }
+    .sheet-head .lot-modal-name { font-size: 16.5px; }
+    .lot-modal-body .blk-para,
+    .lot-modal-body .blk-list li { font-size: 14px; }
+    .lot-modal-body .blk-list li > .blk-list > li,
+    .lot-modal-body .blk-list li > p { font-size: 13px; }
+  }
+  @media (max-width: 359px) {
+    .guide-mini-btn { padding: 0 6px; font-size: 11.5px; }
+    .panel-bar-title { font-size: 13.5px; gap: 4px; }
   }
 </style>
 </head>
@@ -411,6 +461,7 @@
         <span class="panel-count" id="lotCount">0</span>
       </div>
       <div class="panel-bar-right">
+        <button type="button" class="guide-mini-btn" id="guideBtn" title="서비스 이용안내(필독) 보기" aria-label="서비스 이용안내(필독) 보기">📋 이용안내</button>
         <button type="button" class="panel-collapse-btn" id="collapseBtn" title="목록 접기 (지도 크게 보기)" aria-label="무료주차 장소 목록 접기" aria-expanded="true">▼</button>
       </div>
     </div>
@@ -424,9 +475,6 @@
         <div class="search-status" id="searchStatus" hidden></div>
         <div class="search-results" id="searchResults"></div>
       </div>
-      <button type="button" class="guide-btn" id="guideBtn">
-        <span>📋 서비스 이용안내(필독)</span><span class="go">보기 ›</span>
-      </button>
       <div class="lot-list" id="lotList"></div>
     </div>
     <div class="panel-footer">
@@ -486,6 +534,22 @@
   </div>
 </div>
 
+<div class="sheet-modal" id="lotDetailModal" role="dialog" aria-modal="true" aria-labelledby="lotDetailTitle">
+  <div class="sheet-box lot-modal-box">
+    <div class="sheet-head lot-modal-head">
+      <div class="lot-modal-title-wrap">
+        <h2 class="lot-modal-name" id="lotDetailTitle">주차장</h2>
+        <div class="lot-modal-tags" id="lotDetailTags"></div>
+      </div>
+      <button type="button" class="sheet-close" data-close="lotDetailModal">닫기 ✕</button>
+    </div>
+    <div class="sheet-body" id="lotDetailBody">
+      <p class="lot-modal-addr" id="lotDetailAddr"></p>
+      <div class="lot-modal-body" id="lotDetailContent"></div>
+    </div>
+  </div>
+</div>
+
 <div class="sheet-modal" id="airportModal" role="dialog" aria-modal="true" aria-labelledby="airportTitle">
   <div class="sheet-box">
     <div class="sheet-head">
@@ -505,7 +569,6 @@ let rvClient = null;
 let roadview = null;
 let myLocOverlay = null;
 let lotOverlays = [];
-let infoOverlay = null;
 let activeLotKey = null;
 let roadviewMode = false;
 
@@ -775,28 +838,27 @@ function buildLotItem(lot) {
   const toggle = document.createElement("button");
   toggle.type = "button";
   toggle.className = "lot-toggle";
-  toggle.setAttribute("aria-expanded", "false");
+  toggle.setAttribute("aria-haspopup", "dialog");
+  toggle.setAttribute("aria-controls", "lotDetailModal");
   const toggleLabel = document.createElement("span");
-  toggleLabel.textContent = "*상세안내▼ (" + (lot.notice_date || "") + "공지)";
+  toggleLabel.textContent = "*상세안내";
   toggle.appendChild(toggleLabel);
+  const toggleArrow = document.createElement("span");
+  toggleArrow.className = "toggle-arrow";
+  toggleArrow.setAttribute("aria-hidden", "true");
+  toggleArrow.textContent = "▸";
+  toggle.appendChild(toggleArrow);
+  const notice = document.createElement("span");
+  notice.className = "notice-ymd";
+  notice.textContent = "(" + (lot.notice_date || "") + "공지)";
+  toggle.appendChild(notice);
   item.appendChild(toggle);
-
-  const detail = document.createElement("div");
-  detail.className = "lot-detail";
-  renderLotDetailInto(detail, lot);
-  item.appendChild(detail);
 
   toggle.addEventListener("click", (e) => {
     e.stopPropagation();
-    const open = detail.classList.toggle("open");
-    toggle.setAttribute("aria-expanded", open ? "true" : "false");
-    toggleLabel.textContent = (open ? "*상세안내▲" : "*상세안내▼") + " (" + (lot.notice_date || "") + "공지)";
-    if (open) {
-      const first = detail.querySelector(".blk-list li, .blk-para, .lot-extra-line");
-      if (first && first.scrollIntoView) first.scrollIntoView({ block: "nearest" });
-    }
+    selectLot(lot, false);
+    openLotDetailModal(lot);
   });
-  detail.addEventListener("click", (e) => e.stopPropagation());
 
   item.addEventListener("click", () => selectLot(lot, true));
 
@@ -881,73 +943,45 @@ function renderLotDetailInto(container, lot) {
   renderBlocks(container, lot.details || []);
 }
 
-/* ===== 주차장 팝업 ===== */
+/* ===== 주차장 상세안내 모달 ===== */
 function closeLotInfo() {
-  if (infoOverlay) {
-    infoOverlay.setMap(null);
-    infoOverlay = null;
-  }
+  closeSheet("lotDetailModal");
 }
 
-function openLotInfo(lot, assumeCenter) {
-  if (!map) return;
-  closeLotInfo();
+function openLotDetailModal(lot) {
+  if (!lot) return;
+  const titleEl = document.getElementById("lotDetailTitle");
+  const tagsEl = document.getElementById("lotDetailTags");
+  const addrEl = document.getElementById("lotDetailAddr");
+  const contentEl = document.getElementById("lotDetailContent");
+  if (!titleEl || !tagsEl || !addrEl || !contentEl) return;
 
-  const card = document.createElement("div");
-  card.className = "pk-info-card";
-
-  const x = document.createElement("button");
-  x.type = "button";
-  x.className = "pk-info-x";
-  x.textContent = "✕";
-  x.setAttribute("aria-label", "닫기");
-  x.addEventListener("click", closeLotInfo);
-  card.appendChild(x);
-
-  const head = document.createElement("div");
-  head.className = "pk-info-head";
-  const nm = document.createElement("div");
-  nm.className = "pk-info-name";
-  nm.textContent = lot.name;
-  head.appendChild(nm);
-  const sub = document.createElement("div");
-  sub.className = "pk-info-sub";
-  sub.textContent = "🕒 운영시간: " + (lot.hours || "미표기");
-  head.appendChild(sub);
-  const ad = document.createElement("div");
-  ad.className = "pk-info-addr";
-  ad.textContent = "📍 " + (lot.address || "");
-  head.appendChild(ad);
-  card.appendChild(head);
-
-  const pos = new kakao.maps.LatLng(lot.lat, lot.lng);
-  const mapEl = document.getElementById("map");
-  const mapW = mapEl ? mapEl.clientWidth : 360;
-  const mapH = mapEl ? mapEl.clientHeight : 500;
-  let cp = { x: mapW / 2, y: mapH / 2 };
-  if (!assumeCenter) {
-    try { cp = map.getProjection().containerPointFromCoords(pos); } catch (_) {}
+  titleEl.textContent = lot.name || "주차장";
+  tagsEl.innerHTML = "";
+  const hoursChip = document.createElement("span");
+  hoursChip.className = "lot-modal-chip hours" + (lot.hours ? "" : " missing");
+  hoursChip.textContent = "🕒 " + (lot.hours ? lot.hours : "운영시간 미표기");
+  tagsEl.appendChild(hoursChip);
+  if (lot.notice_date) {
+    const noticeChip = document.createElement("span");
+    noticeChip.className = "lot-modal-chip notice";
+    noticeChip.textContent = "공지 " + lot.notice_date;
+    tagsEl.appendChild(noticeChip);
   }
-  const availBelow = mapH - cp.y - 34;
-  const availAbove = cp.y - 34;
-  const below = availBelow >= availAbove;
 
-  const wrap = document.createElement("div");
-  wrap.className = "pk-info-wrap" + (below ? " below" : "");
-  wrap.appendChild(card);
-  ["click", "mousedown", "touchstart"].forEach(evt => {
-    wrap.addEventListener(evt, e => e.stopPropagation(), evt === "touchstart" ? { passive: true } : undefined);
-  });
+  addrEl.textContent = "📍 " + (lot.address || "");
+  contentEl.innerHTML = "";
+  renderLotDetailInto(contentEl, lot);
+  if (!contentEl.childNodes.length) {
+    const empty = document.createElement("div");
+    empty.className = "empty";
+    empty.textContent = "등록된 상세안내가 없습니다.";
+    contentEl.appendChild(empty);
+  }
 
-  infoOverlay = new kakao.maps.CustomOverlay({
-    map: map,
-    position: pos,
-    content: wrap,
-    xAnchor: 0.5,
-    yAnchor: below ? 0 : 1,
-    zIndex: 33,
-    clickable: true
-  });
+  openSheet("lotDetailModal");
+  const body = document.getElementById("lotDetailBody");
+  if (body) body.scrollTop = 0;
 }
 
 function selectLot(lot, pan) {
@@ -969,7 +1003,6 @@ function selectLot(lot, pan) {
     if (map.getLevel() > 5) map.setLevel(5);
     map.panTo(pos);
   }
-  openLotInfo(lot, !!pan);
 }
 
 function clearActiveLot() {
@@ -1016,6 +1049,7 @@ function renderLotMarkers() {
       if (roadviewMode) return;
       selectLot(lot, false);
       if (map) map.panTo(pos);
+      openLotDetailModal(lot);
     });
 
     lotOverlays.push(overlay);
