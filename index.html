@@ -270,7 +270,7 @@
   .pk-info-addr { font-size: 11.5px; color: #4b5563; margin-top: 3px; line-height: 1.4; word-break: break-word; }
   .pk-info-near {
     margin-top: 7px; padding-top: 6px; border-top: 1px dashed #e5e7eb;
-    font-size: 11.5px; font-weight: 700; color: #047857; line-height: 1.45; word-break: break-word;
+    font-size: 11.5px; font-weight: 700; color: #047857; line-height: 1.45; word-break: break-word; white-space: pre-line;
   }
 
   /* ===== 거리 측정(줄자) ===== */
@@ -391,7 +391,7 @@
     .sidebar { width: 100%; height: 50%; border-right: none; border-top: 1px solid var(--line); }
     .map-wrap { height: 50%; }
     .lot-list { padding: 4px 10px 10px; }
-    .pk-info-card { width: 260px; }
+    .pk-info-card { width: 280px; }
     .search-section { padding: 8px 10px 7px; }
     .search-results { max-height: 120px; }
   }
@@ -1119,8 +1119,8 @@ function nearbyLotSummary(lat, lng) {
     if (!nearest || d < nearest.d) nearest = { lot: lot, d: d };
   });
   if (!nearest) return "🅿️ 주변 무료주차장 정보 없음";
-  if (within1km > 0) return "🅿️ 주변 무료주차장 " + within1km + "곳 (1km 이내)";
-  return "🅿️ 1km 이내 없음 · 가장 가까운 곳: " + nearest.lot.name + " (" + formatDistance(nearest.d) + ")";
+  if (within1km > 0) return "🅿️ 1km 이내 무료주차장 " + within1km + "곳";
+  return "🅿️ 1km 이내 무료주차장 없음\n최근접 " + nearest.lot.name + " · " + formatDistance(nearest.d);
 }
 
 function doSearch() {
