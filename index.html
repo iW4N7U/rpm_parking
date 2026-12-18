@@ -236,7 +236,20 @@
   .panel-footer {
     flex-shrink: 0; padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
     border-top: 1px solid var(--line); background: #f9fafb;
+    display: flex; flex-direction: column; gap: 8px;
   }
+  .usage-btn {
+    width: 100%; min-height: 44px; padding: 10px 12px; border-radius: 10px;
+    border: 1px solid #bfdbfe; background: #eff6ff; color: #1e40af;
+    font-family: inherit; font-size: 13.5px; font-weight: 800; cursor: pointer; text-align: left;
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  }
+  .usage-btn:active { background: #dbeafe; }
+  .usage-badge {
+    flex-shrink: 0; font-size: 11.5px; font-weight: 800; padding: 2px 8px; border-radius: 999px;
+    background: #ffffff; color: #1d4ed8; border: 1px solid #bfdbfe;
+  }
+  .usage-badge.over { background: #fef2f2; color: #b91c1c; border-color: #fecaca; }
   .airport-btn {
     width: 100%; min-height: 44px; padding: 11px 12px; border-radius: 10px;
     border: 1px solid #a7f3d0; background: #ecfdf5; color: #065f46;
@@ -463,6 +476,82 @@
   .lot-modal-body .blk-head.blk-h5 { font-size: 14px; }
   .lot-modal-body .blk-head.blk-h4 { font-size: 15px; }
 
+  /* 상세안내 모달 하단: 주차기록 추가 */
+  .lot-modal-foot {
+    flex-shrink: 0; padding: 10px 16px calc(12px + env(safe-area-inset-bottom));
+    border-top: 1px solid var(--line); background: #f8fafc;
+    display: flex; flex-direction: column; gap: 6px;
+  }
+  .lot-usage-btn {
+    width: 100%; min-height: 46px; padding: 11px 14px; border: none; border-radius: 10px;
+    background: #1d4ed8; color: #ffffff; font-family: inherit; font-size: 14px; font-weight: 800;
+    cursor: pointer;
+  }
+  .lot-usage-btn:active { background: #1e40af; }
+  .lot-usage-note { font-size: 11.5px; color: #6b7280; font-weight: 600; text-align: center; line-height: 1.4; }
+  .lot-usage-status {
+    font-size: 12.5px; font-weight: 800; color: #047857; line-height: 1.45; text-align: center;
+    background: #ecfdf5; border: 1px solid #a7f3d0; border-radius: 8px; padding: 6px 8px; word-break: break-word;
+  }
+  .lot-usage-status.warn { color: #b45309; background: #fffbeb; border-color: #fde68a; }
+  .lot-usage-status[hidden] { display: none; }
+
+  /* ===== 이달의 무료주차 이용내역 모달 ===== */
+  .usage-modal-box { max-width: 520px; max-height: 86vh; }
+  .usage-month-nav {
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 12px; padding: 8px;
+  }
+  .usage-nav-btn {
+    flex-shrink: 0; width: 44px; height: 44px; border-radius: 10px; border: 1px solid #bfdbfe;
+    background: #ffffff; color: #1e40af; font-family: inherit; font-size: 13px; font-weight: 800; cursor: pointer;
+  }
+  .usage-nav-btn:active { background: #dbeafe; }
+  .usage-month-label { flex: 1; text-align: center; font-size: 16px; font-weight: 800; color: #1e3a8a; }
+  .usage-summary-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 10px; }
+  .usage-summary { font-size: 14px; font-weight: 800; color: #111827; }
+  .usage-summary.over { color: #b91c1c; }
+  .usage-device-note {
+    margin: 6px 0 0; padding: 7px 10px; border-radius: 8px; background: #f3f4f6;
+    font-size: 12px; color: #4b5563; font-weight: 600; line-height: 1.5;
+  }
+  .usage-list { margin-top: 10px; display: flex; flex-direction: column; gap: 8px; }
+  .usage-item {
+    display: flex; align-items: flex-start; justify-content: space-between; gap: 10px;
+    border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; background: #ffffff;
+  }
+  .usage-item-main { flex: 1; min-width: 0; }
+  .usage-date { font-size: 12px; font-weight: 800; color: #1d4ed8; line-height: 1.4; }
+  .usage-name { font-size: 14px; font-weight: 800; color: #111827; margin-top: 2px; line-height: 1.4; word-break: break-word; }
+  .usage-addr { font-size: 12.5px; color: #4b5563; margin-top: 2px; line-height: 1.45; word-break: break-word; }
+  .usage-del-btn {
+    flex-shrink: 0; min-width: 52px; min-height: 40px; padding: 7px 10px; border-radius: 9px;
+    border: 1px solid #fecaca; background: #fff5f5; color: #b91c1c;
+    font-family: inherit; font-size: 12.5px; font-weight: 800; cursor: pointer;
+  }
+  .usage-del-btn:active { background: #fee2e2; }
+  .usage-empty {
+    text-align: center; color: #6b7280; font-size: 13px; padding: 22px 10px; line-height: 1.6;
+    border: 1px dashed #d1d5db; border-radius: 12px; background: #f9fafb;
+  }
+  .usage-tools {
+    display: flex; align-items: center; gap: 8px; margin-top: 10px;
+  }
+  .usage-io-btn {
+    flex: 1; min-height: 42px; padding: 8px 10px; border-radius: 10px;
+    border: 1px solid #cbd5e1; background: #f8fafc; color: #0f172a;
+    font-family: inherit; font-size: 13px; font-weight: 800; cursor: pointer;
+    display: inline-flex; align-items: center; justify-content: center; gap: 4px; white-space: nowrap;
+  }
+  .usage-io-btn:active { background: #e2e8f0; }
+  .usage-io-status {
+    margin-top: 8px; padding: 7px 10px; border-radius: 8px; font-size: 12.5px; font-weight: 700;
+    background: #eff6ff; border: 1px solid #bfdbfe; color: #1e40af; line-height: 1.45; word-break: break-word;
+  }
+  .usage-io-status.ok { background: #ecfdf5; border-color: #a7f3d0; color: #047857; }
+  .usage-io-status.warn { background: #fffbeb; border-color: #fde68a; color: #b45309; }
+  .usage-io-status[hidden] { display: none; }
+
   .warn-banner {
     display: none; padding: 14px 16px; background: #fef2f2; color: #991b1b; font-size: 13px;
     border-bottom: 1px solid #fecaca; line-height: 1.5;
@@ -526,6 +615,10 @@
       <div class="lot-list" id="lotList"></div>
     </div>
     <div class="panel-footer">
+      <button type="button" class="usage-btn" id="usageBtn" title="이달의 무료주차 이용내역 보기" aria-label="이달의 무료주차 이용내역 보기">
+        <span>🗓️ 이달의 무료주차 이용내역</span>
+        <span class="usage-badge" id="usageBadge">0/3</span>
+      </button>
       <button type="button" class="airport-btn" id="airportBtn">✈️ 공항 서비스 안내</button>
     </div>
   </aside>
@@ -614,6 +707,11 @@
       <p class="lot-modal-addr" id="lotDetailAddr"></p>
       <div class="lot-modal-body" id="lotDetailContent"></div>
     </div>
+    <div class="lot-modal-foot" id="lotDetailFoot">
+      <button type="button" class="lot-usage-btn" id="lotUsageBtn">🅿️ 주차기록 추가하기</button>
+      <div class="lot-usage-status" id="lotUsageStatus" hidden></div>
+      <div class="lot-usage-note">이 기록은 서버가 아닌 현재 기기 브라우저에만 저장됩니다.</div>
+    </div>
   </div>
 </div>
 
@@ -624,6 +722,33 @@
       <button type="button" class="sheet-close" data-close="airportModal">닫기 ✕</button>
     </div>
     <div class="sheet-body" id="airportBody"></div>
+  </div>
+</div>
+
+<div class="sheet-modal" id="usageModal" role="dialog" aria-modal="true" aria-labelledby="usageTitle">
+  <div class="sheet-box usage-modal-box">
+    <div class="sheet-head">
+      <h2 id="usageTitle">🗓️ 이달의 무료주차 이용내역</h2>
+      <button type="button" class="sheet-close" data-close="usageModal">닫기 ✕</button>
+    </div>
+    <div class="sheet-body">
+      <div class="usage-month-nav">
+        <button type="button" class="usage-nav-btn" id="usagePrevBtn" aria-label="이전 달" title="이전 달">◀</button>
+        <div class="usage-month-label" id="usageMonthLabel">-</div>
+        <button type="button" class="usage-nav-btn" id="usageNextBtn" aria-label="다음 달" title="다음 달">▶</button>
+      </div>
+      <div class="usage-summary-row">
+        <span class="usage-summary" id="usageSummary">이번 달 이용 0 / 3회</span>
+      </div>
+      <p class="usage-device-note">이 기록은 서버가 아닌 현재 기기 브라우저에만 저장됩니다.</p>
+      <div class="usage-tools">
+        <button type="button" class="usage-io-btn" id="usageBackupBtn" title="주차 기록을 JSON 파일로 백업" aria-label="주차 기록 JSON 백업">📥 백업</button>
+        <button type="button" class="usage-io-btn" id="usageRestoreBtn" title="JSON 백업 파일에서 주차 기록 복원" aria-label="JSON 백업 파일에서 주차 기록 복원">📤 복원</button>
+        <input type="file" id="usageRestoreInput" accept=".json,application/json" hidden aria-label="주차 기록 백업 파일 선택">
+      </div>
+      <div class="usage-io-status" id="usageIoStatus" role="status" hidden></div>
+      <div class="usage-list" id="usageList"></div>
+    </div>
   </div>
 </div>
 
@@ -654,6 +779,13 @@ let lotGroupIdByKey = {};
 let lotGroupEls = {};
 let lotItemEls = {};
 let activeRegionId = "all";
+
+/* 무료주차 이용내역(브라우저 localStorage 전용) */
+const USAGE_STORAGE_KEY = "rpm_parking_usage_v1";
+const USAGE_MONTHLY_LIMIT = 3;
+let usageData = {};
+let usageViewMonth = "";
+let currentDetailLotKey = null;
 
 /* 초기 현재 위치 */
 let autoLocating = false;
@@ -1126,6 +1258,14 @@ function openLotDetailModal(lot) {
     empty.className = "empty";
     empty.textContent = "등록된 상세안내가 없습니다.";
     contentEl.appendChild(empty);
+  }
+
+  currentDetailLotKey = lot.key;
+  const usageStatusEl = document.getElementById("lotUsageStatus");
+  if (usageStatusEl) {
+    usageStatusEl.hidden = true;
+    usageStatusEl.textContent = "";
+    usageStatusEl.classList.remove("warn");
   }
 
   openSheet("lotDetailModal");
@@ -1769,6 +1909,320 @@ function renderAirportModal() {
 document.getElementById("guideBtn").addEventListener("click", () => { renderGuideModal(); openSheet("guideModal"); });
 document.getElementById("airportBtn").addEventListener("click", () => { renderAirportModal(); openSheet("airportModal"); });
 
+/* ===== 이달의 무료주차 이용내역 (브라우저 localStorage 전용, 서버 전송 없음) ===== */
+function pad2(n) { return String(n).padStart(2, "0"); }
+function monthKeyOf(d) { return d.getFullYear() + "-" + pad2(d.getMonth() + 1); }
+function currentMonthKey() { return monthKeyOf(new Date()); }
+function formatUsageStamp(d) {
+  return d.getFullYear() + "-" + pad2(d.getMonth() + 1) + "-" + pad2(d.getDate()) + " " + pad2(d.getHours()) + ":" + pad2(d.getMinutes());
+}
+
+function normalizeUsageRecord(r) {
+  return {
+    id: String(r.id || ("u" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6))),
+    at: String(r.at || ""),
+    lotKey: r.lotKey != null ? String(r.lotKey) : "",
+    lotId: r.lotId != null ? String(r.lotId) : (r.lotKey != null ? String(r.lotKey) : ""),
+    name: String(r.name || ""),
+    address: String(r.address || "")
+  };
+}
+
+function loadUsageData() {
+  usageData = {};
+  try {
+    const raw = window.localStorage.getItem(USAGE_STORAGE_KEY);
+    if (!raw) return;
+    const parsed = JSON.parse(raw);
+    if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) return;
+    Object.keys(parsed).forEach(m => {
+      if (!/^\d{4}-\d{2}$/.test(m) || !Array.isArray(parsed[m])) return;
+      usageData[m] = parsed[m].filter(r => r && typeof r === "object").map(normalizeUsageRecord);
+    });
+  } catch (_) { usageData = {}; }
+}
+
+function saveUsageData() {
+  try {
+    window.localStorage.setItem(USAGE_STORAGE_KEY, JSON.stringify(usageData));
+    return true;
+  } catch (_) { return false; }
+}
+
+function usageRecords(month) {
+  return Array.isArray(usageData[month]) ? usageData[month] : [];
+}
+function currentMonthUsageCount() { return usageRecords(currentMonthKey()).length; }
+
+function updateUsageBadge() {
+  const el = document.getElementById("usageBadge");
+  if (!el) return;
+  const n = currentMonthUsageCount();
+  el.textContent = n + "/" + USAGE_MONTHLY_LIMIT;
+  el.classList.toggle("over", n > USAGE_MONTHLY_LIMIT);
+}
+
+function addUsageRecord(lot) {
+  if (!lot) return null;
+  const now = new Date();
+  const month = monthKeyOf(now);
+  const rec = {
+    id: "u" + now.getTime().toString(36) + Math.random().toString(36).slice(2, 6),
+    at: formatUsageStamp(now),
+    lotKey: String(lot.key || ""),
+    lotId: String(lot.id != null ? lot.id : (lot.key || "")),
+    name: String(lot.name || ""),
+    address: String(lot.address || "")
+  };
+  if (!Array.isArray(usageData[month])) usageData[month] = [];
+  usageData[month].push(rec);
+  const saved = saveUsageData();
+  updateUsageBadge();
+  return { rec: rec, month: month, count: usageData[month].length, saved: saved };
+}
+
+function deleteUsageRecord(month, id) {
+  const list = usageRecords(month);
+  const idx = list.findIndex(r => r.id === id);
+  if (idx < 0) return false;
+  list.splice(idx, 1);
+  if (list.length) usageData[month] = list;
+  else delete usageData[month];
+  saveUsageData();
+  updateUsageBadge();
+  return true;
+}
+
+function parseMonthKey(m) {
+  const mm = /^(\d{4})-(\d{2})$/.exec(m || "");
+  if (!mm) return null;
+  return { y: Number(mm[1]), m: Number(mm[2]) };
+}
+
+function shiftMonthKey(m, delta) {
+  const p = parseMonthKey(m) || parseMonthKey(currentMonthKey());
+  return monthKeyOf(new Date(p.y, p.m - 1 + delta, 1));
+}
+
+function renderUsageModal() {
+  if (!usageViewMonth) usageViewMonth = currentMonthKey();
+  const p = parseMonthKey(usageViewMonth) || parseMonthKey(currentMonthKey());
+  const labelEl = document.getElementById("usageMonthLabel");
+  if (labelEl) labelEl.textContent = p.y + "년 " + p.m + "월";
+
+  const list = usageRecords(usageViewMonth).slice().sort((a, b) => String(b.at).localeCompare(String(a.at)));
+  const n = list.length;
+  const isCur = usageViewMonth === currentMonthKey();
+  const sumEl = document.getElementById("usageSummary");
+  if (sumEl) {
+    sumEl.textContent = (isCur ? "이번 달 이용 " : p.m + "월 이용 ") + n + " / " + USAGE_MONTHLY_LIMIT + "회";
+    sumEl.classList.toggle("over", n > USAGE_MONTHLY_LIMIT);
+  }
+
+  const listEl = document.getElementById("usageList");
+  if (!listEl) return;
+  listEl.innerHTML = "";
+  if (!n) {
+    const empty = document.createElement("div");
+    empty.className = "usage-empty";
+    empty.style.whiteSpace = "pre-line";
+    empty.textContent = isCur
+      ? "이번 달에 기록된 무료주차 이용내역이 없습니다.\n주차장 상세안내의 '🅿️ 주차기록 추가하기' 버튼으로 기록할 수 있습니다."
+      : "이 달에 기록된 무료주차 이용내역이 없습니다.";
+    listEl.appendChild(empty);
+    return;
+  }
+
+  list.forEach(rec => {
+    const item = document.createElement("div");
+    item.className = "usage-item";
+    item.dataset.usageId = rec.id;
+
+    const main = document.createElement("div");
+    main.className = "usage-item-main";
+    const date = document.createElement("div");
+    date.className = "usage-date";
+    date.textContent = "🕒 " + rec.at;
+    main.appendChild(date);
+    const nm = document.createElement("div");
+    nm.className = "usage-name";
+    nm.textContent = rec.name || "(주차장 이름 없음)";
+    main.appendChild(nm);
+    const ad = document.createElement("div");
+    ad.className = "usage-addr";
+    ad.textContent = "📍 " + (rec.address || "");
+    main.appendChild(ad);
+    item.appendChild(main);
+
+    const del = document.createElement("button");
+    del.type = "button";
+    del.className = "usage-del-btn";
+    del.dataset.delId = rec.id;
+    del.setAttribute("aria-label", (rec.name || "주차 기록") + " 삭제");
+    del.textContent = "삭제";
+    del.addEventListener("click", () => {
+      deleteUsageRecord(usageViewMonth, rec.id);
+      renderUsageModal();
+    });
+    item.appendChild(del);
+    listEl.appendChild(item);
+  });
+}
+
+function openUsageModal(month) {
+  usageViewMonth = month || currentMonthKey();
+  setUsageIoStatus("", "");
+  renderUsageModal();
+  openSheet("usageModal");
+}
+
+/* ===== 내 기기 JSON 백업·복원 ===== */
+function setUsageIoStatus(msg, cls) {
+  const el = document.getElementById("usageIoStatus");
+  if (!el) return;
+  el.textContent = msg || "";
+  el.className = "usage-io-status" + (cls ? " " + cls : "");
+  el.hidden = !msg;
+}
+
+function usageDateCompact(d) {
+  return "" + d.getFullYear() + pad2(d.getMonth() + 1) + pad2(d.getDate());
+}
+
+function exportUsageBackup() {
+  const now = new Date();
+  const payload = {
+    app: "rpm_parking",
+    key: USAGE_STORAGE_KEY,
+    exported_at: formatUsageStamp(now),
+    monthly_limit: USAGE_MONTHLY_LIMIT,
+    usage: usageData
+  };
+  const fileName = "rpm_parking_usage_backup_" + usageDateCompact(now) + ".json";
+  try {
+    const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = fileName;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => { try { URL.revokeObjectURL(url); } catch (_) {} }, 4000);
+    setUsageIoStatus("📥 " + fileName + " 파일로 백업했습니다.", "ok");
+  } catch (_) {
+    setUsageIoStatus("⚠️ 백업 파일을 만들지 못했습니다.", "warn");
+  }
+}
+
+function usageRecordSignature(r) {
+  return [r.at, r.lotKey || r.lotId || "", r.name || ""].join("|");
+}
+
+function restoreUsageFromText(text) {
+  let parsed;
+  try { parsed = JSON.parse(text); } catch (_) { return { ok: false, reason: "JSON 파일을 읽지 못했습니다." }; }
+  let src = null;
+  if (parsed && typeof parsed === "object" && !Array.isArray(parsed)) {
+    if (parsed.usage && typeof parsed.usage === "object" && !Array.isArray(parsed.usage)) src = parsed.usage;
+    else if (parsed.data && typeof parsed.data === "object" && !Array.isArray(parsed.data)) src = parsed.data;
+    else src = parsed;
+  }
+  if (!src) return { ok: false, reason: "백업 파일 형식이 아닙니다." };
+
+  const result = { added: 0, dup: 0, skipped: 0, months: 0 };
+  Object.keys(src).forEach(m => {
+    if (!/^\d{4}-\d{2}$/.test(m) || !Array.isArray(src[m])) return;
+    if (!Array.isArray(usageData[m])) usageData[m] = [];
+    const cur = usageData[m];
+    const ids = new Set(cur.map(r => r.id));
+    const sigs = new Set(cur.map(usageRecordSignature));
+    let monthAdded = 0;
+    src[m].forEach(raw => {
+      if (!raw || typeof raw !== "object") { result.skipped++; return; }
+      const rec = normalizeUsageRecord(raw);
+      if (!rec.at) { result.skipped++; return; }
+      const sig = usageRecordSignature(rec);
+      if (ids.has(rec.id) || sigs.has(sig)) { result.dup++; return; }
+      cur.push(rec);
+      ids.add(rec.id);
+      sigs.add(sig);
+      result.added++;
+      monthAdded++;
+    });
+    if (monthAdded) result.months++;
+    if (!cur.length) delete usageData[m];
+  });
+  if (!result.added && !result.dup && !result.skipped) return { ok: false, reason: "백업 파일에 복원할 주차 기록이 없습니다." };
+  if (!saveUsageData()) return { ok: false, reason: "브라우저 저장소에 저장하지 못했습니다 (시크릿 모드 등)." };
+  updateUsageBadge();
+  renderUsageModal();
+  return { ok: true, added: result.added, dup: result.dup, skipped: result.skipped, months: result.months };
+}
+
+document.getElementById("usageBackupBtn").addEventListener("click", exportUsageBackup);
+document.getElementById("usageRestoreBtn").addEventListener("click", () => {
+  const input = document.getElementById("usageRestoreInput");
+  if (input) { input.value = ""; input.click(); }
+});
+document.getElementById("usageRestoreInput").addEventListener("change", (e) => {
+  const file = e.target.files && e.target.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = () => {
+    const res = restoreUsageFromText(String(reader.result || ""));
+    if (res.ok) {
+      let msg = "📤 " + res.added + "건 복원됨";
+      if (res.dup) msg += " · 중복 " + res.dup + "건 건너뜀";
+      if (res.skipped) msg += " · 잘못된 항목 " + res.skipped + "건 건너뜀";
+      setUsageIoStatus(msg, "ok");
+    } else {
+      setUsageIoStatus("⚠️ " + res.reason, "warn");
+    }
+  };
+  reader.onerror = () => setUsageIoStatus("⚠️ 파일을 읽지 못했습니다.", "warn");
+  reader.readAsText(file);
+  e.target.value = "";
+});
+
+document.getElementById("usageBtn").addEventListener("click", () => openUsageModal(currentMonthKey()));
+document.getElementById("usagePrevBtn").addEventListener("click", () => {
+  usageViewMonth = shiftMonthKey(usageViewMonth, -1);
+  renderUsageModal();
+});
+document.getElementById("usageNextBtn").addEventListener("click", () => {
+  usageViewMonth = shiftMonthKey(usageViewMonth, 1);
+  renderUsageModal();
+});
+document.getElementById("lotUsageBtn").addEventListener("click", () => {
+  const lot = lots.find(l => l.key === currentDetailLotKey);
+  if (!lot) return;
+  const res = addUsageRecord(lot);
+  if (!res) return;
+  const st = document.getElementById("lotUsageStatus");
+  if (st) {
+    let msg = "✅ 이번 달 " + res.count + "/" + USAGE_MONTHLY_LIMIT + "회 기록됨";
+    let warn = res.count > USAGE_MONTHLY_LIMIT;
+    if (warn) msg += " · 월 3회 한도를 넘었습니다";
+    if (!res.saved) {
+      msg = "⚠️ 브라우저 저장소에 저장하지 못했습니다 (시크릿 모드 등)";
+      warn = true;
+    }
+    st.textContent = msg;
+    st.classList.toggle("warn", warn);
+    st.hidden = false;
+  }
+  mapToast("이번 달 " + res.count + "/" + USAGE_MONTHLY_LIMIT + "회 기록됨");
+});
+
+window.addEventListener("storage", (e) => {
+  if (e.key !== USAGE_STORAGE_KEY) return;
+  loadUsageData();
+  updateUsageBadge();
+  const um = document.getElementById("usageModal");
+  if (um && um.classList.contains("open")) renderUsageModal();
+});
+
 /* ===== 접기/펼치기 ===== */
 const collapseBtn = document.getElementById("collapseBtn");
 const panelRestoreBtn = document.getElementById("panelRestoreBtn");
@@ -2065,6 +2519,8 @@ document.getElementById("rvFab").addEventListener("click", toggleRoadviewMode);
 /* ===== 초기화 ===== */
 async function init() {
   syncPanelLabels();
+  loadUsageData();
+  updateUsageBadge();
   try {
     const r = await fetch("./data/parking.json", { cache: "no-cache" });
     if (!r.ok) throw new Error("HTTP " + r.status);
